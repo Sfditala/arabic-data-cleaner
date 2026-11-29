@@ -18,6 +18,12 @@ const steps = (plan.steps || []).filter((s) => {
     for (const k of Object.keys(m)) if (!seen[s.column]?.has(k)) { delete m[k]; dropped.push(`mapping «${k}» in ${s.column}: not in the file`); }
     if (!Object.keys(m).length) return false;
   }
+  if (s.op === 'dedupe') {
+    // A column where every row is different (an ID) can never find a duplicate: matching on it is a no-op
+    const byCol = Object.fromEntries(prof.profile.map((p) => [p.column, p]));
+    const useless = (s.args?.match_on || []).filter((c) => byCol[c] && byCol[c].distinct === prof.row_count);
+    if (!(s.args?.match_on || []).length || useless.length) { dropped.push(`dedupe on «${useless.join(', ') || 'nothing'}»: every row is different there, so no duplicate could be found`); return false; }
+  }
   return true;
 });
 const clean = { summary_ar: plan.summary_ar, steps };
