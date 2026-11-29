@@ -1,0 +1,501 @@
+customer_id,name,phone,city,email,signup_date,total_spent
+C1001,رنا الرفاعي,(78) 4504805,عمان ,rana.rifai68@example.com,٢٠/٠٧/٢٠٢٣,230.75
+C1002,إبراهيم حداد,,Madaba,ibrahim.haddad56@example.com,03/01/2023,88.25
+C1003,يوسف العمري,(79) 7355706,Aman,yousef.omari49@example.com,2025-07-02,0
+C1004,علي الرفاعي,(78) 5513781,عمّان,ali.rifai61@example.com,13/12/2025,15.5
+C1005,زيد البدور,962-77-814-6327,عمان ,zaid.bdour19@example.com,١٥/٠٨/٢٠٢٣,230.75
+C1006,آمنة العلي,٠٧٨٩٠٠٥٣٥٤,جرش,amna.ali46@example.com,20/06/2024,88.25
+C1007,زيد مصطفى,078 836 9832,مأدبا,zaid.mustafa12@example.com,2023-11-17,120
+C1008,أحمد الشامي,00962775609523,السلط,ahmad.shami34@example.com,20-3-2023,120
+C1009,  زيد  البدور ,0770094948,العقبة,zaid.bdour33@example.com,٠٤/١٠/٢٠٢٣,0
+C1010,سارة الخطيب,079 006 8578,Zarka,sara.khatib61@example.com,31/02/2024,230.75
+C1011,فاطمة عودة,077290,الزرقاء,fatima.odeh94@example.com,2025-11-11,0
+C1012,أسامة القاسم,,عمّان - الأردن,osama.qasem99@example.com,١٥/٠٤/٢٠٢٣,42
+C1013,سامي البدور,+962 77 0215810,aqaba,sami.bdour18@example.com,2024/11/26,0
+C1014,أحمد حداد,+962 78 8240946,aqaba,ahmad.haddad35example.com,06/12/2024,42
+C1015,Hiba Mustafa,+962 79 1232276,عمَان,hiba.mustafa25@example.com,١٦/٠٨/٢٠٢٣,15.5
+C1016,إبراهيم سليمان,(78) 7462522,Zarqa,ibrahim.suleiman87@example.com,٠٢/٠٥/٢٠٢٤,310
+C1017,  أسامة  العلي ,079 757 7355,amman,osama.ali4@example.com,11/02/2023,310
+C1018,فاطمة مصطفى,+962 78 9624365,Jerash,fatima.mustafa10@example.com,2024/11/27,230.75
+C1019,آمنة الحسن,+962794240871,الزرقاء,amna.hasan30@example.com,21-3-2024,88.25
+C1020,لين العلي,077249,Madaba,leen.ali79@example.com,8-8-2023,230.75
+C1021,خالد سليمان,079 174 2610,عمان,khaled.suleiman64@example.com,2025/10/04,88.25
+C1022,سامي العلي,٠٧٩٧٠٨٣٧٩٢,الزرقاء,sami.ali42@example.com,26/07/2023,230.75
+C1023,أحمد سليمان,0782309717,عمان ,ahmad.suleiman18@example,١٥/٠٥/٢٠٢٣,310
+C1024,علي العمري,0796841470,عمان ,ali.omari46example.com,2025-10-10,120
+C1025,محمد الرفاعي,00962794148525,Aqaba,mohammad.rifai65@example.com,25/09/2025,42
+C1026,رهف الشامي,+962 79 2913072,AMMAN,rahaf.shami13@example.com,2023-01-14,230.75
+C1027,سامي القاسم,962-77-817-6823,إربد,sami.qasem80@example.com,2023-03-12,0
+C1028,سامي النجار,962-78-236-1078,إربد,sami.najjar10@example.com,٠٤/٠٧/٢٠٢٣,42
+C1029,علي البدور,+962799364670,Aqaba,ali.bdour22@example.com,2023-02-06,42
+C1030,جنى العمري,(79) 4134683,كرك,jana.omari22@example.com,2024-08-07,15.5
+C1031,أحمد عودة,079 890 0871,عمَان,ahmad.odeh43@example.com,١١/١١/٢٠٢٤,120
+C1032,سامي البدور,00962777180023,اربد ,sami.bdour39@example.com,2023-11-23,15.5
+C1033,مريم حداد,078 163 5458,zarqa,mariam.haddad97@example.com,18/08/2023,120
+C1034,Laila Al-Zoubi,00962780333653,Zarqa,laila.zoubi1@example.com,2024-05-28,0
+C1035,لين القاسم,00962797803682,عمان,leen.qasem72@example.com,2023/01/23,42
+C1036,سارة الشامي,(79) 2695152,Amman,sara.shami1@example.com,2025-02-11,310
+C1037,جنى الحسن,079 314 3667,عمَان,jana.hasan5@example.com,2024-01-05,88.25
+C1038,محمد النجار,077 673 9481,amman,mohammad.najjar77@example.com,2025-01-05,0
+C1039,خالد النجار,٠٧٨٤٣٣٩٩٧٦,Jerash,khaled.najjar8@example.com,٠٧/٠٤/٢٠٢٤,15.5
+C1040,ليلى القاسم,+962 78 6427720,Amman,laila.qasem31@example.com,14-12-2025,230.75
+C1041,علي العمري,00962791241493,الزرقا,ali.omari78@example.com,2023/07/02,15.5
+C1042,حمزة حداد,078 499 1677,عمّان - الأردن,hamza.haddad51@example.com,١٢/٠٥/٢٠٢٤,120
+C1043,حمزة حداد,962-78-402-6859,Irbed,hamza.haddad66@example.com,28/12/2023,120
+C1044,حمزة حداد,(78) 5378050,اربد ,hamza.haddad42@example.com,2024-10-27,0
+C1045,مالك حداد,+962 79 9351862,Zarka,malek.haddad99@example.com,١٥/١٠/٢٠٢٣,88.25
+C1046,عمر الشامي,0773043483,العقبة,omar.shami54@example.com,18/05/2024,310
+C1047,خالد الشامي,00962780085997,irbid,khaled.shami32@example.com,16/12/2025,15.5
+C1048,  لين  عودة ,079934,Jerash,leen.odeh9@example.com,28/02/2024,310
+C1049,عمر العمري,078822,امان,omar.omari32@example,٢٨/٠٢/٢٠٢٥,310
+C1050,مالك مصطفى,+962 78 1351176,عمان/الاردن,malek.mustafa97@example.com,٢١/٠٨/٢٠٢٤,310
+C1051,علي النجار,٠٧٩٤٢٢٣٣٨١,مادبا,ali.najjar84@example.com,2023/12/27,88.25
+C1052,نور الشامي,+962772077642,عمّان - الأردن,noor.shami43@example.com,04/06/2024,0
+C1053,  رنا  سليمان ,962-78-996-3932,Zarka,rana.suleiman34@example.com,2024-07-11,230.75
+C1054,إبراهيم الرفاعي,(78) 6130445,عمَان,ibrahim.rifai47@example.com,2024-10-03,88.25
+C1055,  فاطمة  مصطفى ,+962 79 7423293,إربد,fatima.mustafa89@example.com,٠٣/٠١/٢٠٢٣,230.75
+C1056,  زيد  الحسن ,٠٧٩٩١٤٨٦٥٤,عمان العاصمة,zaid.hasan47@example.com,05/10/2024,42
+C1057,ليلى الزعبي,(77) 1807334,Amman,laila.zoubi3@example.com,24/05/2025,230.75
+C1058,رهف البدور,٠٧٩٧٨٣٧١٥١,zarqa,rahaf.bdour60@example.com,2023/05/04,88.25
+C1059,حمزة العمري,+962 77 0958918,عمَان,hamza.omari40@example.com,15-4-2023,88.25
+C1060,زيد الشامي,+962 77 8331258,عمان,zaid.shami73@example.com,2023/06/09,15.5
+C1061,حمزة سليمان,962-78-524-7157,مادبا,hamza.suleiman8@example.com,١٧/٠٣/٢٠٢٣,230.75
+C1062,مالك الشامي,962-78-403-4171,Aman,malek.shami91example.com,2023-04-26,88.25
+C1063,رنا حداد,(78) 9351643,irbid,rana.haddad13@example.com,٢٦/١١/٢٠٢٣,230.75
+C1064,دانة الزعبي,(79) 6563212,عمَان,dana.zoubi63@example.com,2025-04-01,310
+C1065,أحمد الحسن,(77) 2765444,زرقاء,ahmad.hasan84example.com,13/05/2025,15.5
+C1066,جنى النجار,078 165 6647,AMMAN,jana.najjar23@example.com,2023-11-23,15.5
+C1067,نور الرفاعي,٠٧٨٨١١٧٣٢٠,عمان ,noor.rifai16@example.com,22/11/2023,310
+C1068,رهف عودة,(79) 5288200,العقبة,rahaf.odeh68@example.com,2025/11/04,230.75
+C1069,أحمد النجار,079285,Amman,ahmad.najjar10@example.com,٠٥/١٢/٢٠٢٤,310
+C1070,سامي الرفاعي,079326,Aman,sami.rifai85@example.com,31/02/2024,42
+C1071,دانة العمري,+962783001960,Jerash,dana.omari94@example.com,2024-07-16,15.5
+C1072,سامي الرفاعي,+962 77 9504466,"Amman, Jordan",sami.rifai81@example.com,14/07/2023,230.75
+C1073,مريم حداد,٠٧٧٤٢٠٧٨٥٨,"Amman, Jordan",mariam.haddad24@example.com,١٠/٠٩/٢٠٢٣,42
+C1074,ليلى العلي,+962777106419,Irbid,laila.ali2@example.com,10/02/2023,42
+C1075,ساره حداد,٠٧٧٨٨١٠١١٢,Jerash,sara.haddad56@example.com,2024-08-20,310
+C1076,محمد الحسن,٠٧٩٨٠٥٦٣٩٦,الزرقا,mohammad.hasan75@example.com,16/06/2024,120
+C1077,  جنى  النجار ,962-79-741-4356,Karak,jana.najjar50@example.com,2023-04-04,42
+C1078,دانة مصطفى,0785076742,Irbed,dana.mustafa49@example.com,١٩/٠٧/٢٠٢٣,120
+C1079,  إبراهيم  سليمان ,00962798979834,Irbid,ibrahim.suleiman17@example.com,2024/12/11,42
+C1080,رنا الزعبي,962-79-067-3490,Aqaba,rana.zoubi69@example.com,2024-09-03,310
+C1081,آمنة البدور,٠٧٨٣٠٤٨١٣٧,كرك,amna.bdour60@example.com,2024-04-08,15.5
+C1082,يوسف القاسم,077 721 1781,zarqa,yousef.qasem51@example.com,١٣/٠٢/٢٠٢٤,230.75
+C1083,مالك العمري,٠٧٩٧٩٧١١٤٧,Zarka,malek.omari90@example.com,24-1-2023,42
+C1084,أسامة العلي,00962781821563,Irbed,osama.ali54@example.com,05/04/2023,88.25
+C1085,علي سليمان,+962788917378,اربد,ali.suleiman25@example.com,2024-09-18,88.25
+C1086,رنا الشامي,00962773866235,زرقاء,rana.shami64@example.com,2024/07/22,310
+C1087,خالد الرفاعي,٠٧٨١٩٧٩٢٣٧,عمان العاصمة,khaled.rifai19@example.com,20-1-2025,88.25
+C1088,دانة الرفاعي,٠٧٨٤٧٧٧٠٠٦,عمان,dana.rifai77@example.com,6-10-2025,310
+C1089,مالك العلي,+962 78 7537547,Amman,malek.ali27@example.com,21/12/2024,310
+C1090,محمد حداد,(77) 2430011,Jerash,mohammad.haddad43@@example.com,2023/03/16,0
+C1091,علي القاسم,962-77-196-1482,عمَان,ali.qasem7@example.com,1-1-2025,88.25
+C1092,أسامة البدور,00962790786666,Aman,osama.bdour25@example.com,2025-07-02,0
+C1093,ليلى حداد,+962782333510,العقبة,laila.haddad68@example.com,16/01/2024,310
+C1094,لين الشامي,00962770669980,عمّان,leen.shami52@example.com,2023-06-11,15.5
+C1095,Mohammad Al-Hasan,078745,Irbed,mohammad.hasan84@example.com,2023/07/23,42
+C1096,رهف الزعبي,00962776626051,Aqaba,rahaf.zoubi5@example.com,22-3-2024,120
+C1097,  حمزة  عودة ,(79) 9344617,Aqaba,hamza.odeh5@example.com,2025-03-09,42
+C1098,يوسف الحسن,962-77-838-7283,عمان العاصمة,yousef.hasan4@example.com,26/08/2025,88.25
+C1099,محمد النجار,٠٧٨١٩١٧٠٣٧,zarqa,mohammad.najjar40@example.com,١٣/٠٨/٢٠٢٤,230.75
+C1100,مريم القاسم,+962 77 1921641,اربد ,mariam.qasem33@example.com,2024-08-24,0
+C1101,هبة العلي,(77) 5338869,عمان ,hiba.ali31@example.com,28/03/2024,42
+C1102,مريم الزعبي,+962 79 0445765,Irbed,mariam.zoubi27@example.com,12/09/2024,230.75
+C1103,سامي الشامي,0794756710,Aqaba,sami.shami7@example.com,2023-11-10,120
+C1104,Jana Al-Qasem,(78) 5093300,عمان العاصمة,jana.qasem56@example.com,19/04/2025,230.75
+C1105,آمنة الخطيب,077 330 8051,عمان,amna.khatib81@example.com,28-9-2024,310
+C1106,فاطمة حداد,962-79-459-9568,As-Salt,fatima.haddad48@example.com,2023-01-16,310
+C1107,محمد البدور,0779682208,مادبا,mohammad.bdour7@example.com,2023/10/12,0
+C1108,يوسف مصطفى,00962775255041,Amman,yousef.mustafa46@example.com,١٧/١٢/٢٠٢٥,230.75
+C1109,محمد البدور,(77) 5659935,aqaba,mohammad.bdour52@example.com,2023/09/18,230.75
+C1110,سامي الشامي,962-79-085-5471,عمان/الاردن,sami.shami86@example.com,٢٨/٠٣/٢٠٢٤,42
+C1111,آمنة الزعبي,00962771819614,amman,amna.zoubi96@example.com,2023/12/21,230.75
+C1112,رهف الخطيب,962-78-449-2790,عمان ,rahaf.khatib61@example.com,15-12-2025,230.75
+C1113,  دانة  مصطفى ,962-79-981-0894,عمان,dana.mustafa96@example.com,١٨/٠١/٢٠٢٥,15.5
+C1114,جنى البدور,٠٧٨١٨٣٩٤٤٧,سلط,jana.bdour62@example.com,2024/09/19,120
+C1115,زيد النجار,00962776750637,عمان,zaid.najjar21@example.com,2025-04-09,120
+C1116,هبة حداد,+962796941998,عمّان,hiba.haddad13@example.com,١٠/٠٤/٢٠٢٣,42
+C1117,رهف الخطيب,962-77-167-7232,عمان العاصمة,rahaf.khatib96@example.com,2025/11/08,120
+C1118,أحمد الرفاعي,962-78-871-6168,Aman,ahmad.rifai21@example.com,2025-02-21,88.25
+C1119,مريم العمري,079 644 2371,"Amman, Jordan",mariam.omari65@example.com,04/06/2025,42
+C1120,عمر النجار,0792134828,امان,omar.najjar46@example.com,2023/03/12,15.5
+C1121,نور العلي,,عمان العاصمة,noor.ali46@example.com,09/04/2025,15.5
+C1122,لين العمري,,الزرقاء,leen.omari44@example.com,2025/12/14,0
+C1123,أحمد الحسن,٠٧٧٤٦٢٨١٩٤,اربد ,ahmad.hasan75@example.com,٠٤/٠٣/٢٠٢٥,120
+C1124,أحمد القاسم,+962772433064,امان,ahmad.qasem71@example.com,2025/02/05,120
+C1125,دانة مصطفى,962-79-905-9582,As-Salt,dana.mustafa95@example.com,18-11-2024,42
+C1126,لين العلي,962-79-735-0775,Zarqa,leen.ali60@example.com,٠٦/١١/٢٠٢٥,42
+C1127,نور القاسم,079 066 7172,عمان العاصمة,noor.qasem83@example.com,08/05/2023,0
+C1128,إبراهيم الرفاعي,962-77-537-1475,Irbed,ibrahim.rifai62@example.com,2025-12-12,230.75
+C1129,سارة العمري,962-78-089-3194,عمان,sara.omari37@example.com,7-9-2023,310
+C1130,سارة القاسم,+962 79 6290712,سلط,sara.qasem6@example.com,١٧/٠٥/٢٠٢٣,42
+C1131,  مالك  عودة ,962-77-971-0711,العقبة,malek.odeh38@example.com,2023-03-18,310
+C1132,هبة الرفاعي,٠٧٩٢٩٧٠٥٧٢,amman,hiba.rifai76@@example.com,٠٧/٠٣/٢٠٢٤,120
+C1133,عمر البدور,(79) 8818571,عمان/الاردن,omar.bdour10@example.com,2023-04-24,42
+C1134,آمنة الخطيب,٠٧٧٨١٧٨٤٧٢,مأدبا,amna.khatib53@example.com,13-5-2024,230.75
+C1135,جنى البدور,+962782948470, عمان,jana.bdour62@example.com,2023-08-17,310
+C1136,سامي سليمان,+962 79 7393373,عمان,sami.suleiman97@example.com,2024-05-08,42
+C1137,خالد سليمان,0774104234,عمان العاصمة,khaled.suleiman48@example.com,2024-04-25,310
+C1138,عمر البدور,0781161302,عمان ,omar.bdour40@example.com,2024/02/28,120
+C1139,نور سليمان,+962 79 0063943,"Amman, Jordan",noor.suleiman22@example.com,2025-02-19,15.5
+C1140,  فاطمة  الخطيب ,962-79-625-2760,كرك,fatima.khatib41@example.com,19/09/2023,42
+C1141,  لين  عودة ,+962799346807,جرش,leen.odeh9@gmail,2024/02/28,310
+C1142,ليلى عودة,962-78-244-1507,Madaba,laila.odeh88@example.com,11/03/2023,120
+C1143,جنى الرفاعي,+962 79 8471464,الكرك,jana.rifai82@example.com,15-2-2025,88.25
+C1144,آمنة حداد,+962 78 2731672,Karak,amna.haddad56@example.com,2023-03-23,120
+C1145,مالك الخطيب,0785931862,عمان ,malek.khatib93@example.com,2023-06-08,15.5
+C1146,حمزة الرفاعي,962-78-824-4583, عمان,hamza.rifai5@example.com,2025-04-13,42
+C1147,مريم البدور,079950,irbid,mariam.bdour15@example.com,2023/04/22,0
+C1148,مريم سليمان,٠٧٩٤٦٢٨٨٩٧,زرقاء,mariam.suleiman89@example.com,2023-05-02,15.5
+C1149,علي الشامي,(78) 2385052,سلط,ali.shami87@example.com,2023/12/28,120
+C1150,آمنة العلي,962-77-156-3635,Irbed,amna.ali67@example.com,2024-11-02,310
+C1151,  آمنة  عودة ,00962786175244,اربد,amna.odeh31@example.com,09/11/2023,230.75
+C1152,يوسف مصطفى,,amman,yousef.mustafa62@example.com,2024/08/16,42
+C1153,  مالك  عودة ,+962785046694,عمّان,malek.odeh80@example.com,2024-10-05,15.5
+C1154,فاطمة العلي,077 328 1556,عمان العاصمة,fatima.ali72@example.com,٢٨/١٠/٢٠٢٥,15.5
+C1155,فاطمة العمري,٠٧٩٢٧٩٤٠١٩,Zarka,fatima.omari48@example.com,2024-04-02,42
+C1156,إبراهيم العمري,+962781025607,Aqaba,ibrahim.omari20@example.com,2024-02-28,42
+C1157,إبراهيم الرفاعي,00962773499717,عمّان - الأردن,ibrahim.rifai48@example.com,4-7-2024,88.25
+C1158,نور الحسن,00962782147147,مادبا,noor.hasan12@example.com,3-1-2025,0
+C1159,محمد العمري,077 240 2557,عمَان,mohammad.omari23@example.com,2024/12/12,0
+C1160,محمد النجار,,امان,mohammad.najjar75@example.com,2023-04-24,120
+C1161,سامي البدور,(78) 9340722,AMMAN,sami.bdour43@example.com,12-5-2023,120
+C1162,زيد العلي,962-77-073-7504,عمَان,zaid.ali75@example.com,2023/04/20,15.5
+C1163,جنى الرفاعي,٠٧٧٤٤٤٩٤٥٤,زرقاء,jana.rifai24@example.com,2023/08/08,15.5
+C1164,إبراهيم البدور,+962781546999,Aqaba,ibrahim.bdour50@example.com,2024-01-12,0
+C1165,إبراهيم الزعبي,077068,مادبا,ibrahim.zoubi99@example.com,2024/01/25,310
+C1166,دانة مصطفى,٠٧٧٦٤١٠٠٣٧,Irbid,dana.mustafa65@example.com,31/02/2024,120
+C1167,يوسف الزعبي,٠٧٩٥٩٣١٦٠٢,عمان ,yousef.zoubi62@example.com,2024/04/03,42
+C1168,نور القاسم,0790667172,عمان العاصمة,noor.qasem83@@example.com,2023/05/08,0
+C1169,أسامة الزعبي,962-79-611-1489,عمان ,osama.zoubi77@example.com,2024/04/26,0
+C1170,سامي العلي,078 294 3480,Amman,sami.ali87@example.com,2024-11-03,230.75
+C1171,زيد الحسن,(79) 9148654,Amman,zaid.hasan47@@example.com,05/10/2024,42
+C1172,زيد عودة,+962798624381,amman,zaid.odeh67@example.com,2024-03-05,15.5
+C1173,  مالك  القاسم ,00962794658409,Amman,malek.qasem66@example.com,31/02/2024,15.5
+C1174,نور البدور,+962 78 0931925,عمّان,noor.bdour80@example.com,10-12-2025,120
+C1175,فاطمة الحسن,+962788431413,"Amman, Jordan",fatima.hasan46@example.com,2025/07/10,88.25
+C1176,مريم النجار,079 476 2020,عمّان - الأردن,mariam.najjar30@example.com,2024-05-25,310
+C1177,  رنا  الزعبي ,٠٧٨١٨٧١٣٢٦,جرش,rana.zoubi48@example.com,2024-10-25,0
+C1178,مالك حداد,00962781755306,Salt,malek.haddad27@example.com,2023-02-28,310
+C1179,محمد البدور,+962 77 3278948,اربد ,mohammad.bdour53@example.com,2023-10-07,120
+C1180,رنا الرفاعي,+962 78 8688500,عمان,rana.rifai38@example.com,17-4-2023,15.5
+C1181,خالد الخطيب,078 618 3654,Salt,khaled.khatib91@gmail,2024-02-02,88.25
+C1182,يوسف عودة,00962771590109,AMMAN,yousef.odeh4@example.com,2023-06-20,0
+C1183,لين العلي,+962 79 7695206,aqaba,leen.ali43@example.com,20/11/2023,310
+C1184,زيد البدور,962-78-134-5117,عمان العاصمة,zaid.bdour81example.com,2023-09-01,230.75
+C1185,  زيد  النجار ,0789727611, عمان,zaid.najjar57@example.com,3-6-2024,120
+C1186,زيد النجار,+962779808453,Amman,zaid.najjar31@example.com,2025-04-05,230.75
+C1187,Sami Al-Shami,962-79-475-6710,Aqaba,sami.shami7@example.com,١٠/١١/٢٠٢٣,120
+C1188,ليلى عودة,+962784932573,إربد,laila.odeh91@example.com,2024-05-25,310
+C1189,هبة البدور,962-78-493-6657,Irbid,hiba.bdour80@example.com,1-1-2023,88.25
+C1190,علي العلي,(77) 1703981,السلط,ali.ali60@example.com,2024-10-18,88.25
+C1191,رهف البدور,00962799590294,irbid,rahaf.bdour88@example.com,2023-07-13,88.25
+C1192,هبه حداد,٠٧٩٦٩٤١٩٩٨,عمان,hiba.haddad13@example.com,10-4-2023,42
+C1193,جنى القاسم,+962 78 5093300,عمان ,jana.qasem56@example.com,19/04/2025,230.75
+C1194,مريم سليمان,962-79-102-1972,امان,mariam.suleiman22@example.com,2025/09/24,88.25
+C1195,إبراهيم عودة,٠٧٨٦٩١٥٢٤٦,AMMAN,ibrahim.odeh18@example.com,٢٦/٠٦/٢٠٢٥,120
+C1196,هبة سليمان,962-78-993-6385, عمان,hiba.suleiman62@example.com,2025-05-20,88.25
+C1197,سامي البدور,0784317974,عمان العاصمة,sami.bdour19@example.com,2025-08-05,0
+C1198,جنى العلي,(78) 0614590,irbid,jana.ali69@example.com,2024-12-19,310
+C1199,أسامة حداد,962-78-502-0146,AMMAN,osama.haddad49@example.com,٢٧/١١/٢٠٢٣,310
+C1200,عمر الشامي,(77) 3043483,aqaba,omar.shami54@example.com,2024-05-18,310
+C1201,رهف مصطفى,+962 77 7511637,Madaba,rahaf.mustafa12@example.com,2024-11-11,310
+C1202,محمد الخطيب,٠٧٩٠١٦٥٠٣٩,امان,mohammad.khatib29@example.com,2024-11-21,0
+C1203,  سارة  البدور ,٠٧٨٥٣٤٠٧٧٧,Aman,sara.bdour63@example.com,23/09/2024,0
+C1204,نور الرفاعي,+962 77 5354291,Aqaba,noor.rifai71@example.com,24-7-2023,88.25
+C1205,أحمد البدور,00962779523542,عمان العاصمة,ahmad.bdour75@example.com,2025/02/28,0
+C1206,فاطمة الرفاعي,00962789205660,عمّان - الأردن,fatima.rifai66@example.com,24-3-2023,230.75
+C1207,فاطمة الخطيب,0795203480,الزرقاء,fatima.khatib42@example.com,2023-04-11,310
+C1208,  ليلى  الزعبي ,962-78-033-3653,زرقاء,laila.zoubi1@example.com,28-5-2024,0
+C1209,  علي  النجار ,(77) 5009374,امان,ali.najjar80@example.com,3-7-2023,310
+C1210,نور عودة,077 557 2189,AMMAN,noor.odeh33@example.com,١٢/٠٤/٢٠٢٤,230.75
+C1211,أحمد العلي,٠٧٧١٩٢٥٢٠٠,عمان العاصمة,ahmad.ali6@example.com,21/11/2025,230.75
+C1212,سامي العمري,00962784674501,amman,sami.omari80@example.com,2024-02-03,0
+C1213,مالك النجار,٠٧٩٦١٣٦١٨٤,كرك,malek.najjar85@example.com,٠٩/٠٤/٢٠٢٤,230.75
+C1214,جنى مصطفى,,الزرقاء,jana.mustafa72@example.com,2025-12-15,42
+C1215,دانة الزعبي,078175,Irbed,dana.zoubi52@example.com,10/05/2025,310
+C1216,ليلى مصطفى,+962772227918, عمان,laila.mustafa72@example.com,١٧/٠٩/٢٠٢٥,88.25
+C1217,Dana Al-Rifai,0773691543,مأدبا,dana.rifai39@example.com,2023-11-03,310
+C1218,ليلى العمري,٠٧٧٢٨٧٠٤٦٥,الكرك,laila.omari1@example.com,2024-03-04,0
+C1219,  سامي  الزعبي ,(77) 5644868,Madaba,sami.zoubi39@example.com,10-1-2025,15.5
+C1220,نور مصطفى,+962790169671,عمان/الاردن,noor.mustafa85@example.com,19-10-2024,15.5
+C1221,سارة النجار,+962773813413,Irbed,sara.najjar30@example.com,16-12-2024,120
+C1222,أسامة النجار,+962781819093,امان,osama.najjar41@example.com,٢٥/٠٧/٢٠٢٥,88.25
+C1223,علي الزعبي,(77) 8309409,عمّان - الأردن,ali.zoubi42@example.com,2025-09-09,42
+C1224,نور النجار,0795761456,امان,noor.najjar27@gmail,2024-05-04,120
+C1225,فاطمة مصطفى,0791327423,عمَان,fatima.mustafa33@example.com,31/02/2024,15.5
+C1226,  مالك  الخطيب ,(78) 3624677,عمان العاصمة,malek.khatib85@example.com,٢٢/٠٩/٢٠٢٤,310
+C1227,محمد العلي,٠٧٩٢٦١٩٩٥٨,Aman,mohammad.ali67@gmail,6-5-2024,15.5
+C1228,  مالك  سليمان ,962-77-148-7740,الزرقا,malek.suleiman84@example.com,1-1-2023,230.75
+C1229,آمنة الرفاعي,0798045472,Jerash,amna.rifai25@example.com,2024/01/03,15.5
+C1230,جنى القاسم,(78) 1295896,عمّان,jana.qasem51@example.com,15/10/2023,42
+C1231,نور النجار,0781678684,الزرقا,noor.najjar91@example.com,2023-06-07,230.75
+C1232,أحمد سليمان,(78) 1388147,امان,ahmad.suleiman63@example.com,2024-02-07,42
+C1233,أسامة مصطفى,(79) 7465075,عمّان - الأردن,osama.mustafa28@example.com,2023-08-02,310
+C1234,مريم سليمان,078 836 3745,عمَان,mariam.suleiman4@example.com,22/05/2023,42
+C1235,حمزة النجار,00962778349803,Aqaba,hamza.najjar55@example.com,2023/09/09,42
+C1236,رنا عودة,00962774403294,الكرك,rana.odeh69@example.com,2023-11-13,120
+C1237,محمد النجار,(79) 1388131,الزرقاء,mohammad.najjar75@example.com,٢٢/٠٤/٢٠٢٣,230.75
+C1238,سامي البدور,00962789340722,"Amman, Jordan",sami.bdour43@example.com,12-5-2023,120
+C1239,علي سليمان,+962788008374,AMMAN,ali.suleiman69@example.com,17/12/2023,0
+C1240,سامي العلي,0798368133,عمّان - الأردن,sami.ali56@example.com,2023-12-09,230.75
+C1241,زيد النجار,078972,AMMAN,zaid.najjar57@example.com,٠٣/٠٦/٢٠٢٤,120
+C1242,  زيد  مصطفى ,+962 78 1459221,Zarka,zaid.mustafa22@example.com,2025-05-11,15.5
+C1243,فاطمة حداد,٠٧٧٥٤٧٢٨٠٣,جرش,fatima.haddad89@example.com,05/06/2025,120
+C1244,ليلى العلي,0785080048,Zarqa,laila.ali13@example.com,2-8-2025,15.5
+C1245,لين العمري,(79) 1886246,Aman,leen.omari35@example.com,2025/06/15,42
+C1246,رهف مصطفى,٠٧٨٨١٢٥٥٥١,Salt,rahaf.mustafa84@example.com,٠٤/٠٣/٢٠٢٥,42
+C1247,أحمد الخطيب,+962793862336,عمان ,ahmad.khatib60@example.com,2024-02-08,0
+C1248,لين العلي,٠٧٧٤٢٨١١٥٢,السلط,leen.ali31@example.com,06/07/2025,15.5
+C1249,زيد مصطفى,٠٧٧٤٥١٤٢٧٦,Zarqa,zaid.mustafa88@example.com,٠٧/٠٢/٢٠٢٣,230.75
+C1250,سامي مصطفى,+962788113114,عمّان - الأردن,sami.mustafa17@example.com,25/05/2023,310
+C1251,آمنة النجار,00962789600369,aqaba,amna.najjar80@example.com,2023-08-02,15.5
+C1252,Ahmad Al-Ali,962-77-761-4365,عمان العاصمة,ahmad.ali92@example.com,11-12-2023,88.25
+C1253,  رهف  الرفاعي ,+962 77 7405446,amman,rahaf.rifai19@example.com,27/05/2023,310
+C1254,علي العلي,077 170 3981,Salt,ali.ali60@example.com,١٨/١٠/٢٠٢٤,88.25
+C1255,جنى الزعبي,0799657245,Irbid,jana.zoubi25@example.com,28/01/2025,15.5
+C1256,  رهف  العلي ,00962777669472,"Amman, Jordan",rahaf.ali51@example.com,2023/02/12,310
+C1257,فاطمة الرفاعي,077 630 7661,Zarka,fatima.rifai17@example.com,20-3-2025,42
+C1258,سامي حداد,+962798518601,سلط,sami.haddad11@example.com,27/11/2025,120
+C1259,خالد العلي,+962786981491,عمان العاصمة,khaled.ali32@example.com,2025-04-08,120
+C1260,ليلى البدور,962-78-067-1048,عمَان,laila.bdour45@example.com,2025-04-17,0
+C1261,هبة حداد,00962793667127,عمَان,hiba.haddad56@example.com,2024-03-27,310
+C1262,سامي القاسم,077319,إربد,sami.qasem39@example.com,27-3-2025,42
+C1263,خالد الرفاعي,(78) 5056127,Amman,khaled.rifai98@example.com,١٦/١١/٢٠٢٥,120
+C1264,فاطمة العمري,+962788342990, عمان,fatima.omari43@example.com,15-12-2024,120
+C1265,عمر العلي,077 625 1557,aqaba,omar.ali56@example.com,2025-04-10,42
+C1266,أسامة البدور,00962771433397,Irbid,osama.bdour91@example.com,2024-10-22,0
+C1267,زيد الشامي,00962785059753,عمّان,zaid.shami81@example.com,2-10-2024,15.5
+C1268,سارة الحسن,077 417 0471,السلط,sara.hasan27@example.com,2024/05/13,15.5
+C1269,هبة العلي,079 559 8749,aqaba,hiba.ali67@example.com,2024-01-14,310
+C1270,فاطمة النجار,(79) 2214480, عمان,fatima.najjar34@example.com,2025-12-07,0
+C1271,هبة عودة,079 612 2138,مأدبا,hiba.odeh58@example.com,2024-09-08,42
+C1272,هبه الرفاعي,(77) 8718129,عمان,hiba.rifai66@example.com,2023-01-02,120
+C1273,إبراهيم القاسم,+962 78 8358650,zarqa,ibrahim.qasem62@example.com,26-6-2025,120
+C1274,نور مصطفى,(78) 4700595,Amman,noor.mustafa43@example.com,2025-12-24,15.5
+C1275,أحمد الخطيب,00962772100521,عمان,ahmad.khatib78@example.com,٠٧/٠٣/٢٠٢٣,42
+C1276,أحمد العلي,077 761 4365,عمان ,ahmad.ali92@example.com,11-12-2023,88.25
+C1277,إبراهيم النجار,077435,amman,ibrahim.najjar26@example.com,٢١/٠٩/٢٠٢٤,15.5
+C1278,ليلى العمري,٠٧٨٣٤٣٩٠٩٥,Amman,laila.omari79@example.com,26/05/2025,42
+C1279,ساره الرفاعي,+962786566755,As-Salt,sara.rifai95@example.com,18-3-2025,120
+C1280,سارة القاسم,00962770511172,irbid,sara.qasem88@example.com,٠٨/٠٣/٢٠٢٣,120
+C1281,نور النجار,962-78-289-0257,زرقاء,noor.najjar60@example.com,2024-11-10,42
+C1282,رهف الحسن,00962774788783,زرقاء,rahaf.hasan58@example.com,2024-09-07,15.5
+C1283,فاطمة البدور,078191,عمان العاصمة,fatima.bdour48@example.com,2025-01-26,120
+C1284,خالد الحسن,00962782955253,زرقاء,khaled.hasan30@example.com,2023/01/28,120
+C1285,عمر البدور,079 881 8571,عمان/الاردن,omar.bdour10@example.com,٢٤/٠٤/٢٠٢٣,42
+C1286,يوسف الحسن,00962792539344,كرك,yousef.hasan9@example.com,2023/12/19,88.25
+C1287,إبراهيم الرفاعي,+962775164187,"Amman, Jordan",ibrahim.rifai56@example.com,١٠/٠٣/٢٠٢٣,42
+C1288,فاطمة القاسم,00962771154444,Aman,fatima.qasem99@example.com,11/10/2025,15.5
+C1289,لين الرفاعي,077 820 2578,الزرقا,leen.rifai44@example.com,2025/06/17,310
+C1290,سارة الرفاعي,+962 78 6566755,Salt,sara.rifai95@example.com,2025-03-18,120
+C1291,ليلى العلي,962-79-323-1314,Irbid,laila.ali87@example.com,2025-09-11,88.25
+C1292,  مريم  البدور ,078235,عمّان - الأردن,mariam.bdour74@example.com,٠٨/١١/٢٠٢٥,88.25
+C1293,إبراهيم القاسم,(78) 9568058,عمان/الاردن,ibrahim.qasem55example.com,2025-06-08,230.75
+C1294,محمد حداد,00962797313619,Karak,mohammad.haddad87@example.com,١٢/٠٩/٢٠٢٥,0
+C1295,  لين  عودة ,00962795107431,Zarka,leen.odeh66@example.com,2024-06-07,120
+C1296,حمزة العمري,077515,إربد,hamza.omari71@example.com,2024-07-19,15.5
+C1297,آمنة الزعبي,,Aman,amna.zoubi49@example.com,18-2-2025,88.25
+C1298,فاطمة مصطفى,077 284 5298,امان,fatima.mustafa30@example.com,١٢/١٢/٢٠٢٣,88.25
+C1299,سارة حداد,0772428512,amman,sara.haddad44@example.com,2024-02-14,230.75
+C1300,عمر الزعبي,(79) 4498513,إربد,omar.zoubi39@example.com,٠٦/١٠/٢٠٢٣,120
+C1301,فاطمة القاسم,077 195 3816,AMMAN,fatima.qasem5@example.com,2023-04-04,0
+C1302,آمنة النجار,٠٧٧٥٢٢٣٠٧٦,عمّان,amna.najjar76@example.com,2025-05-06,0
+C1303,مريم النجار,,سلط,mariam.najjar67@example.com,23/08/2025,42
+C1304,محمد القاسم,077 362 3035, عمان,mohammad.qasem50@example.com,19/08/2023,88.25
+C1305,إبراهيم القاسم,+962789568058,عمان/الاردن,ibrahim.qasem55@example.com,08/06/2025,230.75
+C1306,دانة حداد,٠٧٧٧٩٠٤١٥٦,إربد,dana.haddad13example.com,2023-07-23,230.75
+C1307,Malek Al-Omari,0797971147,زرقاء,malek.omari90@example.com,2023-01-24,42
+C1308,حمزة عودة,079378,عمّان - الأردن,hamza.odeh24@gmail,22-4-2024,88.25
+C1309,خالد العلي,962-78-633-5356,Zarka,khaled.ali73@example.com,2024-08-07,310
+C1310,جنى الخطيب,(77) 6224464,عمان العاصمة,jana.khatib27@example.com,9-2-2025,88.25
+C1311,نور العمري,+962 77 4646270,العقبه,noor.omari84@example.com,31/02/2024,42
+C1312,لين مصطفى,(79) 0153608,Amman,leen.mustafa73@example.com,٠٦/١١/٢٠٢٤,230.75
+C1313,فاطمه العلي,(79) 2108838,aqaba,fatima.ali95@example.com,2024/10/12,15.5
+C1314,محمد الحسن,+962 78 7453783,إربد,mohammad.hasan84@example.com,23-7-2023,42
+C1315,آمنة البدور,(79) 0031449,عمان/الاردن,amna.bdour58@example.com,2023/04/06,42
+C1316,عمر مصطفى,079494,الزرقاء,omar.mustafa1@example.com,2023/02/25,310
+C1317,عمر القاسم,078610,امان,omar.qasem10@example.com,١٤/٠٣/٢٠٢٣,120
+C1318,مالك الرفاعي,962-78-970-1687,Karak,malek.rifai20@example.com,08/02/2023,15.5
+C1319,  آمنة  الرفاعي ,+962 77 3698485,عمان العاصمة,amna.rifai28@example.com,7-4-2025,15.5
+C1320,رنا العمري,٠٧٧٢٠٦٦٣٢٥,Irbid,rana.omari66@example.com,١٥/٠٥/٢٠٢٣,88.25
+C1321,فاطمة العلي,962-79-210-8838,aqaba,fatima.ali95@example.com,2024-10-12,15.5
+C1322,محمد العلي,+962 77 8062320,مأدبا,mohammad.ali71@example.com,2023/01/20,230.75
+C1323,هبة سليمان,00962793393544,امان,hiba.suleiman86@example.com,2023-10-15,310
+C1324,جنى الحسن,+962777414333,زرقاء,jana.hasan49@example.com,2024-08-28,0
+C1325,أحمد العلي,+962787172795,Jerash,ahmad.ali21@example.com,19/05/2025,42
+C1326,ليلى الحسن,, عمان,laila.hasan40@example.com,2023-04-21,15.5
+C1327,زيد النجار,079 918 9916,zarqa,zaid.najjar65@example.com,2024/03/28,120
+C1328,حمزة الحسن,077 718 2469, عمان,hamza.hasan95@example.com,2023-12-03,120
+C1329,دانة القاسم,+962 79 2563480,Amman,dana.qasem5@example,03/02/2023,15.5
+C1330,سامي الشامي,(78) 5183265,zarqa,sami.shami79@example.com,2023-11-07,120
+C1331,  آمنة  حداد ,+962773410826,اربد ,amna.haddad75@example.com,2025-02-16,88.25
+C1332,دانة الحسن,+962 77 1010793,الزرقا,dana.hasan22@example.com,25/02/2023,15.5
+C1333,مالك حداد,٠٧٩٩٣٥١٨٦٢,Zarqa,malek.haddad99@example.com,2023/10/15,88.25
+C1334,عمر الرفاعي,+962781601755,Salt,omar.rifai47@example.com,2024-02-21,15.5
+C1335,إبراهيم النجار,٠٧٨١٦٦٩٣٤٨,"Amman, Jordan",ibrahim.najjar89@example.com,11/08/2024,120
+C1336,مالك حداد,,عمّان - الأردن,malek.haddad2@example.com,2025-06-09,42
+C1337,محمد الخطيب,0770193867,الكرك,mohammad.khatib27@example.com,21/10/2025,310
+C1338,أسامة سليمان,962-78-859-8636,Aman,osama.suleiman35@example.com,2023-07-17,120
+C1339,ليلى البدور,962-79-056-5616,عمان/الاردن,laila.bdour47@example.com,4-7-2024,42
+C1340,سامي الشامي,079 085 5471,عمان/الاردن,sami.shami86@example.com,2024-03-28,42
+C1341,ليلى مصطفى,٠٧٩٧٤١٧٠٢٦,العقبه,laila.mustafa76@example.com,١٠/٠٧/٢٠٢٥,120
+C1342,دانة الرفاعي,00962773691543,Madaba,dana.rifai39@example.com,٠٣/١١/٢٠٢٣,310
+C1343,أسامة النجار,962-77-335-6119,مأدبا,osama.najjar74@example.com,2023-08-15,120
+C1344,خالد النجار,+962799575513,"Amman, Jordan",khaled.najjar27@example.com,١١/٠٤/٢٠٢٤,88.25
+C1345,دانة البدور,٠٧٨٢٥٧٢٣٨٥,عمان العاصمة,dana.bdour30@example.com,2025-04-07,15.5
+C1346,عمر العلي,962-78-074-1374,Zarqa,omar.ali60@example.com,15/08/2024,310
+C1347,علي العمري,962-78-355-1505,irbid,ali.omari50@example,1-12-2024,42
+C1348,إبراهيم القاسم,(77) 3843823,اربد ,ibrahim.qasem93@example.com,2023-10-24,0
+C1349,عمر البدور,(79) 7733087,"Amman, Jordan",omar.bdour39@example.com,٢٣/٠٦/٢٠٢٥,15.5
+C1350,مالك سليمان,+962 77 3969372,اربد ,malek.suleiman21@example.com,2023-07-17,88.25
+C1351,  مريم  العلي ,+962796883106,Aman,mariam.ali37@example.com,2023-11-28,88.25
+C1352,لين الشامي,0770626116,إربد,leen.shami21@example.com,2024-08-25,15.5
+C1353,  ليلى  حداد ,+962775267674,aqaba,laila.haddad36@example.com,١٠/٠٦/٢٠٢٥,0
+C1354,يوسف الزعبي,+962 78 8245040,عمّان,yousef.zoubi25@example.com,2025-09-18,120
+C1355,سامي العلي,٠٧٨٣٠٤١٤٥٢,عمّان - الأردن,sami.ali11@example.com,09/09/2025,88.25
+C1356,إبراهيم مصطفى,+962795565270,zarqa,ibrahim.mustafa15@example.com,12/07/2023,230.75
+C1357,  مالك  النجار ,(78) 6904177,Irbed,malek.najjar3@example.com,2025-09-05,15.5
+C1358,رهف الحسن,+962796255825,Madaba,rahaf.hasan19@example.com,2024-05-18,15.5
+C1359,مالك العمري,0784091031,امان,malek.omari33@example.com,2024-07-26,88.25
+C1360,زيد الشامي,077 833 1258,"Amman, Jordan",zaid.shami73@gmail,2023-06-09,15.5
+C1361,سامي النجار,٠٧٨٢٣٦١٠٧٨,irbid,sami.najjar10@example.com,2023-07-04,42
+C1362,دانه الزعبي,+962 78 1758738,اربد,dana.zoubi52@example.com,10-5-2025,310
+C1363,إبراهيم الحسن,078 682 6991,Salt,ibrahim.hasan43@example.com,٢٢/١٢/٢٠٢٣,120
+C1364,عمر العلي,962-79-579-8682,Irbed,omar.ali57@example.com,01/09/2025,310
+C1365,يوسف حداد,(78) 1000857,amman,yousef.haddad51@@example.com,2023-10-21,0
+C1366,عمر العلي,+962774093056,الزرقاء,omar.ali10@example.com,2023-10-10,15.5
+C1367,علي الرفاعي,0788443203,Irbed,ali.rifai63@example.com,22/08/2024,230.75
+C1368,خالد مصطفى,+962799219164,AMMAN,khaled.mustafa2@example.com,18-2-2025,0
+C1369,هبة الحسن,٠٧٩٦٨٨٦٦٧٥, عمان,hiba.hasan2@example.com,15/06/2025,230.75
+C1370,هبة الرفاعي,+962771196671,amman,hiba.rifai58@example.com,2025-09-08,42
+C1371,نور الشامي,(77) 0290115,AMMAN,noor.shami35@example.com,24/10/2023,42
+C1372,حمزه الحسن,00962777182469,amman,hamza.hasan95@example.com,3-12-2023,120
+C1373,رنا النجار,٠٧٧٢٩٢٥٠٧٤,عمان العاصمة,rana.najjar32@example.com,٠٣/٠٨/٢٠٢٤,230.75
+C1374,مريم الزعبي,079 208 3124, عمان,mariam.zoubi40@example.com,2023-05-21,120
+C1375,خالد الحسن,078 295 5253,Zarqa,khaled.hasan30@example.com,2023/01/28,120
+C1376,لين البدور,+962 77 4641845,irbid,leen.bdour90@example.com,5-10-2025,0
+C1377,إبراهيم مصطفى,078724,عمان العاصمة,ibrahim.mustafa48@example.com,2025/04/11,0
+C1378,إبراهيم الحسن,077 183 7399,مادبا,ibrahim.hasan56@example.com,2024-02-02,120
+C1379,فاطمة مصطفى,+962 77 1713970,Salt,fatima.mustafa62@gmail,11-12-2023,310
+C1380,رنا حداد,+962795025990,امان,rana.haddad16@example.com,03/09/2024,42
+C1381,فاطمة النجار,077 270 4937,zarqa,fatima.najjar96@example.com,2023-01-12,230.75
+C1382,  إبراهيم  النجار ,(79) 0278272,Aman,ibrahim.najjar4@example.com,2024/04/05,42
+C1383,ليلى مصطفى,00962787632371,Salt,laila.mustafa32@example.com,31/02/2024,0
+C1384,لين الشامي,078 612 2202,irbid,leen.shami79@example.com,2024-11-05,310
+C1385,محمد القاسم,078 668 3645,العقبة,mohammad.qasem47@example.com,١٩/٠٥/٢٠٢٤,15.5
+C1386,هبة الرفاعي,(77) 5571271,امان,hiba.rifai92@example.com,2-8-2024,15.5
+C1387,سارة العمري,00962794048684, عمان,sara.omari2@example.com,17/02/2023,15.5
+C1388,مريم العلي,078349,Aqaba,mariam.ali77@example.com,7-3-2025,0
+C1389,فاطمة الشامي,+962 79 0534468,Irbed,fatima.shami59@example.com,2024-11-08,15.5
+C1390,ليلى سليمان,00962792805377,عمّان - الأردن,laila.suleiman28@example.com,2024/07/15,42
+C1391,زيد الخطيب,+962774319554, عمان,zaid.khatib96@example.com,٠٩/٠١/٢٠٢٥,230.75
+C1392,ليلى الشامي,+962787977478,AMMAN,laila.shami65@example.com,2025/09/05,15.5
+C1393,أسامة الزعبي,079 943 1200,aqaba,osama.zoubi24@example.com,12-5-2023,230.75
+C1394,فاطمة الخطيب,+962787342075, عمان,fatima.khatib92@example.com,3-7-2025,120
+C1395,إبراهيم البدور,0781792679,عمَان,ibrahim.bdour15@example.com,7-10-2024,88.25
+C1396,ليلى الزعبي,077209,amman,laila.zoubi71@example.com,2025-01-12,120
+C1397,يوسف حداد,٠٧٨٢٤٥٦٢٤١,العقبه,yousef.haddad47@example.com,2023-11-28,310
+C1398,علي عودة,962-79-545-2970,Aqaba,ali.odeh67@example.com,07/03/2024,310
+C1399,زيد الخطيب,0775779542,irbid,zaid.khatib97@example.com,2023-01-15,88.25
+C1400,فاطمة الرفاعي,962-79-378-3256,AMMAN,fatima.rifai17@example.com,2024/09/21,310
+C1401,  رنا  الخطيب ,078 593 5360,Aman,rana.khatib39@example.com,2024/10/16,120
+C1402,يوسف الخطيب,00962794057300,مأدبا,yousef.khatib90@example.com,2024/04/04,42
+C1403,إبراهيم الخطيب,٠٧٩١٣٠٥٦١٥,Irbid,ibrahim.khatib96@example.com,25-11-2024,88.25
+C1404,جنى مصطفى,00962775081153,عمان العاصمة,jana.mustafa36@example.com,١٥/٠٣/٢٠٢٥,120
+C1405,فاطمه الحسن,077 165 8689,عمان ,fatima.hasan52@example.com,2023-07-16,88.25
+C1406,محمد البدور,(77) 3680485,العقبه,mohammad.bdour29@example.com,2024-02-03,310
+C1407,حمزة عودة,00962784323194,irbid,hamza.odeh37@example.com,2024-12-15,120
+C1408,زيد العلي,,الزرقا,zaid.ali11@example.com,١٦/٠٤/٢٠٢٥,120
+C1409,آمنة البدور,078 490 3112,العقبة,amna.bdour85@example.com,2025/10/10,42
+C1410,علي حداد,+962794381372,الزرقاء,ali.haddad52@example.com,2024-06-22,0
+C1411,عمر الشامي,077284,Aqaba,omar.shami47@example.com,2025-01-08,230.75
+C1412,علي الخطيب,(78) 7236701,AMMAN,ali.khatib61@example.com,15/06/2024,15.5
+C1413,سامي سليمان,0792149562,Zarka,sami.suleiman48@example.com,8-6-2024,15.5
+C1414,علي البدور,0785661359,مادبا,ali.bdour39@example.com,٠١/٠٥/٢٠٢٤,88.25
+C1415,يوسف الزعبي,+962 79 5931602,عمان/الاردن,yousef.zoubi62@example,2024/04/03,42
+C1416,هبة مصطفى,962-79-813-2743,اربد ,hiba.mustafa77@example.com,١٩/٠١/٢٠٢٤,0
+C1417,حمزة الحسن,00962779657249,زرقاء,hamza.hasan81@example.com,2023/12/17,88.25
+C1418,أحمد الشامي,077645,"Amman, Jordan",ahmad.shami64@example.com,١٠/٠٧/٢٠٢٥,42
+C1419,أسامة النجار,(79) 3363387,عمان/الاردن,osama.najjar36example.com,26/01/2023,88.25
+C1420,خالد النجار,0793253659,عمّان,khaled.najjar69@example.com,22-12-2025,88.25
+C1421,علي حداد,+962774685158,مادبا,ali.haddad9@example.com,21-7-2024,0
+C1422,لين سليمان,962-77-031-3007,عمان ,leen.suleiman87@example.com,25/04/2023,0
+C1423,علي الرفاعي,+962 78 5513781,عمان/الاردن,ali.rifai61@example.com,١٣/١٢/٢٠٢٥,15.5
+C1424,يوسف حداد,00962783898692,اربد ,yousef.haddad7@example.com,2023-05-21,230.75
+C1425,نور القاسم,+962785875901,العقبه,noor.qasem18@example.com,2023-11-09,0
+C1426,  مالك  العمري ,٠٧٩٦٢٨٤٨٣٨,مأدبا,malek.omari81@example.com,2-3-2024,120
+C1427,عمر حداد,0793703518,الزرقا,omar.haddad61@example.com,2024-11-23,120
+C1428,زيد الحسن,00962782502487,الزرقاء,zaid.hasan10@example.com,25/07/2025,42
+C1429,محمد العمري,077 484 4260,Amman,mohammad.omari75@example.com,2024-10-21,0
+C1430,حمزة العلي,962-77-098-6840, عمان,hamza.ali90@example.com,3-3-2023,15.5
+C1431,حمزة الحسن,078111,عمَان,hamza.hasan74@example.com,2023/03/22,88.25
+C1432,مريم الخطيب,+962 78 7513613,الزرقا,mariam.khatib83@example.com,2023-03-23,230.75
+C1433,رنا البدور,079438,عمَان,rana.bdour12@example.com,26-4-2023,0
+C1434,سارة الحسن,,Irbid,sara.hasan79@example.com,2023-08-11,120
+C1435,إبراهيم النجار,(77) 6661211,عمَان,ibrahim.najjar13@example.com,2023-05-21,88.25
+C1436,حمزة حداد,+962788758188,عمَان,hamza.haddad97@example.com,2024/04/26,230.75
+C1437,عمر الزعبي,00962794079266,السلط,omar.zoubi76@example.com,٢٤/٠٥/٢٠٢٥,120
+C1438,  حمزة  العمري ,+962 77 2362197,aqaba,hamza.omari29@example.com,2024/10/22,310
+C1439,فاطمة الحسن,٠٧٧١٦٥٨٦٨٩,عمان العاصمة,fatima.hasan52@example.com,16/07/2023,88.25
+C1440,علي الزعبي,+962773069302,aqaba,ali.zoubi84@example.com,17/05/2024,42
+C1441,فاطمة النجار,+962778609139,Jerash,fatima.najjar7@example.com,13/10/2025,15.5
+C1442,يوسف العمري,00962797220327,عمان العاصمة,yousef.omari86@example.com,2025-03-28,310
+C1443,لين الرفاعي,٠٧٧٠٠٠٢٦٠٢,إربد,leen.rifai91@example.com,2024/08/09,15.5
+C1444,أسامة البدور,962-79-719-0726,الزرقاء,osama.bdour84@example.com,23/04/2025,88.25
+C1445,زيد الرفاعي,00962779179620,عمان العاصمة,zaid.rifai82@example.com,2025-04-04,88.25
+C1446,علي النجار,+962775009374,عمان ,ali.najjar80@example.com,2023-07-03,310
+C1447,علي الرفاعي,078 620 3984,Zarka,ali.rifai26@example.com,08/07/2025,230.75
+C1448,Rana Suleiman,078996,Zarqa,rana.suleiman34@example.com,11/07/2024,230.75
+C1449,أحمد الحسن,, عمان,ahmad.hasan69@example.com,06/01/2025,42
+C1450,إبراهيم عودة,0773078309,Jerash,ibrahim.odeh11@example.com,2023-02-09,310
+C1451,أحمد النجار,00962779260026,Aman,ahmad.najjar15@example.com,2025-06-24,0
+C1452,مريم الشامي,(79) 1250090,Zarka,mariam.shami62@example.com,2024-02-17,88.25
+C1453,Dana Al-Rifai,,amman,dana.rifai77@example.com,2025/10/06,310
+C1454,رهف حداد,(79) 2359852,"Amman, Jordan",rahaf.haddad14@example.com,24-5-2023,15.5
+C1455,  رنا  الخطيب ,078 616 1565,عمان/الاردن,rana.khatib20@example.com,21-7-2025,88.25
+C1456,مالك العلي,0797848564,Amman,malek.ali50@example.com,2024-09-14,15.5
+C1457,لين الشامي,+962 78 9347833,Salt,leen.shami34@example.com,٢٣/٠٣/٢٠٢٥,120
+C1458,رهف البدور,(78) 6820882,عمان,rahaf.bdour89@example.com,2025-07-06,230.75
+C1459,آمنة الحسن,٠٧٩٩٣٩٤٨٢٨,عمان/الاردن,amna.hasan24@example.com,2024-11-20,0
+C1460,نور حداد,,As-Salt,noor.haddad77@example.com,26-6-2024,0
+C1461,أسامة مصطفى,962-78-554-5919,Irbid,osama.mustafa58@example.com,2025-02-16,88.25
+C1462,علي حداد,٠٧٨٣٢٠٧٣٠٢,جرش,ali.haddad48@example.com,٢٠/٠٢/٢٠٢٣,230.75
+C1463,هبة الرفاعي,077 871 8129,عمان/الاردن,hiba.rifai66@example.com,02/01/2023,120
+C1464,مالك عودة,٠٧٩٢١٧٩٦١٣,Aqaba,malek.odeh73@example.com,2023-01-13,310
+C1465,رنا حداد,0778583825,amman,rana.haddad85@example.com,27/03/2023,88.25
+C1466,أسامة سليمان,0784241131,امان,osama.suleiman16@example.com,2024-09-18,42
+C1467,  محمد  البدور ,٠٧٧٥٦٥٩٩٣٥,العقبة,mohammad.bdour52@example.com,١٨/٠٩/٢٠٢٣,230.75
+C1468,حمزة الحسن,(77) 0758669,AMMAN,hamza.hasan96@example.com,2025-11-22,230.75
+C1469,لين القاسم,079 288 9093,عمان,leen.qasem47@example.com,2023/03/21,0
+C1470,أحمد العلي,+962770954185,irbid,ahmad.ali76@example.com,2024-10-10,15.5
+C1471,مريم الخطيب,+962780141931,عمان,mariam.khatib44@example.com,2023-08-01,120
+C1472,سارة حداد,٠٧٩٧٩٢٤٦٣٥,"Amman, Jordan",sara.haddad27@example.com,2023-02-23,230.75
+C1473,ليلى حداد,00962771912489,اربد,laila.haddad60@example.com,١٤/٠٨/٢٠٢٥,120
+C1474,أسامة الخطيب,(79) 4712134,AMMAN,osama.khatib45@example.com,2024-05-01,42
+C1475,فاطمة القاسم,+962 79 5941767,عمان/الاردن,fatima.qasem46@example.com,2025/06/01,0
+C1476,مالك الزعبي,+962 78 4460495,عمان,malek.zoubi26@gmail,31/02/2024,88.25
+C1477,دانة العمري,٠٧٨٤٤٣٤٠٠٢,Irbed,dana.omari85@example.com,15/06/2025,0
+C1478,أحمد حداد,٠٧٨٨٢٤٠٩٤٦,العقبة,ahmad.haddad35@example.com,06/12/2024,42
+C1479,سارة حداد,0778810112,جرش,sara.haddad56@example.com,2024-08-20,310
+C1480,سارة العمري,+962797125905,"Amman, Jordan",sara.omari5@example,2025/01/04,15.5
+C1481,هبة مصطفى,٠٧٩١٢٣٢٢٧٦,امان,hiba.mustafa25@example.com,16/08/2023,15.5
+C1482,ليلى حداد,00962780789078,العقبه,laila.haddad57@example.com,2025/01/15,0
+C1483,رهف الخطيب,078 906 0048,Amman,rahaf.khatib13@@example.com,2024-07-27,120
+C1484,عمر النجار,,عمان العاصمة,omar.najjar11@example.com,2025-04-17,230.75
+C1485,نور الرفاعي,,عمَان,noor.rifai16@example.com,2023-11-22,310
+C1486,  رنا  الزعبي ,00962781871326,جرش,rana.zoubi48@example.com,2024-10-25,0
+C1487,مالك الزعبي,0775587239,Jerash,malek.zoubi20@example.com,25/01/2025,310
+C1488,أحمد الرفاعي,+962 77 1299672,Zarqa,ahmad.rifai79@example.com,08/07/2024,120
+C1489,  رهف  الخطيب ,078 449 2790,امان,rahaf.khatib61@example.com,2025-12-15,230.75
+C1490,زيد الرفاعي,,amman,zaid.rifai32@example.com,2025-12-15,310
+C1491,رهف عودة,+962779035072,عمّان,rahaf.odeh4@example.com,22/05/2023,310
+C1492,  خالد  القاسم ,078 092 4061,zarqa,khaled.qasem85@example.com,2023-06-07,0
+C1493,رنا العمري,+962 77 8210565,عمّان,rana.omari21@example.com,15-2-2025,15.5
+C1494,مالك النجار,0770999341,عمّان - الأردن,malek.najjar76@example.com,١٦/٠٤/٢٠٢٣,310
+C1495,محمد البدور,00962773358519,"Amman, Jordan",mohammad.bdour4@example.com,14-10-2025,230.75
+C1496,جنى الخطيب,+962 79 5622777,Jerash,jana.khatib71@example.com,2025-06-04,88.25
+C1497,زيد العلي,+962 77 6638470,امان,zaid.ali1@example.com,13/12/2025,230.75
+C1498,دانة البدور,٠٧٩٦٤٠٢٧٠٧,العقبه,dana.bdour24@example.com,04/12/2023,15.5
+C1499,سامي الرفاعي,٠٧٧١٤١٢٦٩٠,عمان ,sami.rifai30@example.com,2024-05-21,0
+C1500,محمد الخطيب,0799776672,Madaba,mohammad.khatib18@example.com,2024-07-16,120

@@ -1,0 +1,501 @@
+row,name,phone,city,signup_date,email,duplicate_of,review
+1,رنا الرفاعي,+962784504805,عمّان,2023-07-20,rana.rifai68@example.com,,
+2,إبراهيم حداد,,مادبا,,ibrahim.haddad56@example.com,,phone missing;date ambiguous (day/month);
+3,يوسف العمري,+962797355706,عمّان,2025-07-02,yousef.omari49@example.com,,
+4,علي الرفاعي,+962785513781,عمّان,2025-12-13,ali.rifai61@example.com,,
+5,زيد البدور,+962778146327,عمّان,2023-08-15,zaid.bdour19@example.com,,
+6,آمنة العلي,+962789005354,جرش,2024-06-20,amna.ali46@example.com,,
+7,زيد مصطفى,+962788369832,مادبا,2023-11-17,zaid.mustafa12@example.com,,
+8,أحمد الشامي,+962775609523,السلط,2023-03-20,ahmad.shami34@example.com,,
+9,زيد البدور,+962770094948,العقبة,,zaid.bdour33@example.com,,date ambiguous (day/month);
+10,سارة الخطيب,+962790068578,الزرقاء,,sara.khatib61@example.com,,date invalid;
+11,فاطمة عودة,,الزرقاء,2025-11-11,fatima.odeh94@example.com,,phone invalid;
+12,أسامة القاسم,,عمّان,2023-04-15,osama.qasem99@example.com,,phone missing;
+13,سامي البدور,+962770215810,العقبة,2024-11-26,sami.bdour18@example.com,,
+14,أحمد حداد,+962788240946,العقبة,,,,date ambiguous (day/month);email invalid;
+15,هبة مصطفى,+962791232276,عمّان,2023-08-16,hiba.mustafa25@example.com,,
+16,إبراهيم سليمان,+962787462522,الزرقاء,,ibrahim.suleiman87@example.com,,date ambiguous (day/month);
+17,أسامة العلي,+962797577355,عمّان,,osama.ali4@example.com,,date ambiguous (day/month);
+18,فاطمة مصطفى,+962789624365,جرش,2024-11-27,fatima.mustafa10@example.com,,
+19,آمنة الحسن,+962794240871,الزرقاء,2024-03-21,amna.hasan30@example.com,,
+20,لين العلي,,مادبا,2023-08-08,leen.ali79@example.com,,phone invalid;
+21,خالد سليمان,+962791742610,عمّان,2025-10-04,khaled.suleiman64@example.com,,
+22,سامي العلي,+962797083792,الزرقاء,2023-07-26,sami.ali42@example.com,,
+23,أحمد سليمان,+962782309717,عمّان,2023-05-15,,,email invalid;
+24,علي العمري,+962796841470,عمّان,2025-10-10,,,email invalid;
+25,محمد الرفاعي,+962794148525,العقبة,2025-09-25,mohammad.rifai65@example.com,,
+26,رهف الشامي,+962792913072,عمّان,2023-01-14,rahaf.shami13@example.com,,
+27,سامي القاسم,+962778176823,إربد,2023-03-12,sami.qasem80@example.com,,
+28,سامي النجار,+962782361078,إربد,,sami.najjar10@example.com,,date ambiguous (day/month);
+29,علي البدور,+962799364670,العقبة,2023-02-06,ali.bdour22@example.com,,
+30,جنى العمري,+962794134683,الكرك,2024-08-07,jana.omari22@example.com,,
+31,أحمد عودة,+962798900871,عمّان,2024-11-11,ahmad.odeh43@example.com,,
+32,سامي البدور,+962777180023,إربد,2023-11-23,sami.bdour39@example.com,,
+33,مريم حداد,+962781635458,الزرقاء,2023-08-18,mariam.haddad97@example.com,,
+34,ليلى الزعبي,+962780333653,الزرقاء,2024-05-28,laila.zoubi1@example.com,,
+35,لين القاسم,+962797803682,عمّان,2023-01-23,leen.qasem72@example.com,,
+36,سارة الشامي,+962792695152,عمّان,2025-02-11,sara.shami1@example.com,,
+37,جنى الحسن,+962793143667,عمّان,2024-01-05,jana.hasan5@example.com,,
+38,محمد النجار,+962776739481,عمّان,2025-01-05,mohammad.najjar77@example.com,,
+39,خالد النجار,+962784339976,جرش,,khaled.najjar8@example.com,,date ambiguous (day/month);
+40,ليلى القاسم,+962786427720,عمّان,2025-12-14,laila.qasem31@example.com,,
+41,علي العمري,+962791241493,الزرقاء,2023-07-02,ali.omari78@example.com,,
+42,حمزة حداد,+962784991677,عمّان,,hamza.haddad51@example.com,,date ambiguous (day/month);
+43,حمزة حداد,+962784026859,إربد,2023-12-28,hamza.haddad66@example.com,,
+44,حمزة حداد,+962785378050,إربد,2024-10-27,hamza.haddad42@example.com,,
+45,مالك حداد,+962799351862,الزرقاء,2023-10-15,malek.haddad99@example.com,,
+46,عمر الشامي,+962773043483,العقبة,2024-05-18,omar.shami54@example.com,,
+47,خالد الشامي,+962780085997,إربد,2025-12-16,khaled.shami32@example.com,,
+48,لين عودة,,جرش,2024-02-28,leen.odeh9@example.com,,phone invalid;
+49,عمر العمري,,عمّان,2025-02-28,,,phone invalid;email invalid;
+50,مالك مصطفى,+962781351176,عمّان,2024-08-21,malek.mustafa97@example.com,,
+51,علي النجار,+962794223381,مادبا,2023-12-27,ali.najjar84@example.com,,
+52,نور الشامي,+962772077642,عمّان,,noor.shami43@example.com,,date ambiguous (day/month);
+53,رنا سليمان,+962789963932,الزرقاء,2024-07-11,rana.suleiman34@example.com,,
+54,إبراهيم الرفاعي,+962786130445,عمّان,2024-10-03,ibrahim.rifai47@example.com,,
+55,فاطمة مصطفى,+962797423293,إربد,,fatima.mustafa89@example.com,,date ambiguous (day/month);
+56,زيد الحسن,+962799148654,عمّان,,zaid.hasan47@example.com,,date ambiguous (day/month);
+57,ليلى الزعبي,+962771807334,عمّان,2025-05-24,laila.zoubi3@example.com,,
+58,رهف البدور,+962797837151,الزرقاء,2023-05-04,rahaf.bdour60@example.com,,
+59,حمزة العمري,+962770958918,عمّان,2023-04-15,hamza.omari40@example.com,,
+60,زيد الشامي,+962778331258,عمّان,2023-06-09,zaid.shami73@example.com,,
+61,حمزة سليمان,+962785247157,مادبا,2023-03-17,hamza.suleiman8@example.com,,
+62,مالك الشامي,+962784034171,عمّان,2023-04-26,,,email invalid;
+63,رنا حداد,+962789351643,إربد,2023-11-26,rana.haddad13@example.com,,
+64,دانة الزعبي,+962796563212,عمّان,2025-04-01,dana.zoubi63@example.com,,
+65,أحمد الحسن,+962772765444,الزرقاء,2025-05-13,,,email invalid;
+66,جنى النجار,+962781656647,عمّان,2023-11-23,jana.najjar23@example.com,,
+67,نور الرفاعي,+962788117320,عمّان,2023-11-22,noor.rifai16@example.com,,
+68,رهف عودة,+962795288200,العقبة,2025-11-04,rahaf.odeh68@example.com,,
+69,أحمد النجار,,عمّان,,ahmad.najjar10@example.com,,phone invalid;date ambiguous (day/month);
+70,سامي الرفاعي,,عمّان,,sami.rifai85@example.com,,phone invalid;date invalid;
+71,دانة العمري,+962783001960,جرش,2024-07-16,dana.omari94@example.com,,
+72,سامي الرفاعي,+962779504466,عمّان,2023-07-14,sami.rifai81@example.com,,
+73,مريم حداد,+962774207858,عمّان,,mariam.haddad24@example.com,,date ambiguous (day/month);
+74,ليلى العلي,+962777106419,إربد,,laila.ali2@example.com,,date ambiguous (day/month);
+75,سارة حداد,+962778810112,جرش,2024-08-20,sara.haddad56@example.com,,
+76,محمد الحسن,+962798056396,الزرقاء,2024-06-16,mohammad.hasan75@example.com,,
+77,جنى النجار,+962797414356,الكرك,2023-04-04,jana.najjar50@example.com,,
+78,دانة مصطفى,+962785076742,إربد,2023-07-19,dana.mustafa49@example.com,,
+79,إبراهيم سليمان,+962798979834,إربد,2024-12-11,ibrahim.suleiman17@example.com,,
+80,رنا الزعبي,+962790673490,العقبة,2024-09-03,rana.zoubi69@example.com,,
+81,آمنة البدور,+962783048137,الكرك,2024-04-08,amna.bdour60@example.com,,
+82,يوسف القاسم,+962777211781,الزرقاء,2024-02-13,yousef.qasem51@example.com,,
+83,مالك العمري,+962797971147,الزرقاء,2023-01-24,malek.omari90@example.com,,
+84,أسامة العلي,+962781821563,إربد,,osama.ali54@example.com,,date ambiguous (day/month);
+85,علي سليمان,+962788917378,إربد,2024-09-18,ali.suleiman25@example.com,,
+86,رنا الشامي,+962773866235,الزرقاء,2024-07-22,rana.shami64@example.com,,
+87,خالد الرفاعي,+962781979237,عمّان,2025-01-20,khaled.rifai19@example.com,,
+88,دانة الرفاعي,+962784777006,عمّان,,dana.rifai77@example.com,,date ambiguous (day/month);
+89,مالك العلي,+962787537547,عمّان,2024-12-21,malek.ali27@example.com,,
+90,محمد حداد,+962772430011,جرش,2023-03-16,,,email invalid;
+91,علي القاسم,+962771961482,عمّان,2025-01-01,ali.qasem7@example.com,,
+92,أسامة البدور,+962790786666,عمّان,2025-07-02,osama.bdour25@example.com,,
+93,ليلى حداد,+962782333510,العقبة,2024-01-16,laila.haddad68@example.com,,
+94,لين الشامي,+962770669980,عمّان,2023-06-11,leen.shami52@example.com,,
+95,محمد الحسن,,إربد,2023-07-23,mohammad.hasan84@example.com,,phone invalid;
+96,رهف الزعبي,+962776626051,العقبة,2024-03-22,rahaf.zoubi5@example.com,,
+97,حمزة عودة,+962799344617,العقبة,2025-03-09,hamza.odeh5@example.com,,
+98,يوسف الحسن,+962778387283,عمّان,2025-08-26,yousef.hasan4@example.com,,
+99,محمد النجار,+962781917037,الزرقاء,2024-08-13,mohammad.najjar40@example.com,,
+100,مريم القاسم,+962771921641,إربد,2024-08-24,mariam.qasem33@example.com,,
+101,هبة العلي,+962775338869,عمّان,2024-03-28,hiba.ali31@example.com,,
+102,مريم الزعبي,+962790445765,إربد,,mariam.zoubi27@example.com,,date ambiguous (day/month);
+103,سامي الشامي,+962794756710,العقبة,2023-11-10,sami.shami7@example.com,,
+104,جنى القاسم,+962785093300,عمّان,2025-04-19,jana.qasem56@example.com,,
+105,آمنة الخطيب,+962773308051,عمّان,2024-09-28,amna.khatib81@example.com,,
+106,فاطمة حداد,+962794599568,السلط,2023-01-16,fatima.haddad48@example.com,,
+107,محمد البدور,+962779682208,مادبا,2023-10-12,mohammad.bdour7@example.com,,
+108,يوسف مصطفى,+962775255041,عمّان,2025-12-17,yousef.mustafa46@example.com,,
+109,محمد البدور,+962775659935,العقبة,2023-09-18,mohammad.bdour52@example.com,,
+110,سامي الشامي,+962790855471,عمّان,2024-03-28,sami.shami86@example.com,,
+111,آمنة الزعبي,+962771819614,عمّان,2023-12-21,amna.zoubi96@example.com,,
+112,رهف الخطيب,+962784492790,عمّان,2025-12-15,rahaf.khatib61@example.com,,
+113,دانة مصطفى,+962799810894,عمّان,2025-01-18,dana.mustafa96@example.com,,
+114,جنى البدور,+962781839447,السلط,2024-09-19,jana.bdour62@example.com,,
+115,زيد النجار,+962776750637,عمّان,2025-04-09,zaid.najjar21@example.com,,
+116,هبة حداد,+962796941998,عمّان,,hiba.haddad13@example.com,,date ambiguous (day/month);
+117,رهف الخطيب,+962771677232,عمّان,2025-11-08,rahaf.khatib96@example.com,,
+118,أحمد الرفاعي,+962788716168,عمّان,2025-02-21,ahmad.rifai21@example.com,,
+119,مريم العمري,+962796442371,عمّان,,mariam.omari65@example.com,,date ambiguous (day/month);
+120,عمر النجار,+962792134828,عمّان,2023-03-12,omar.najjar46@example.com,,
+121,نور العلي,,عمّان,,noor.ali46@example.com,,phone missing;date ambiguous (day/month);
+122,لين العمري,,الزرقاء,2025-12-14,leen.omari44@example.com,,phone missing;
+123,أحمد الحسن,+962774628194,إربد,,ahmad.hasan75@example.com,,date ambiguous (day/month);
+124,أحمد القاسم,+962772433064,عمّان,2025-02-05,ahmad.qasem71@example.com,,
+125,دانة مصطفى,+962799059582,السلط,2024-11-18,dana.mustafa95@example.com,,
+126,لين العلي,+962797350775,الزرقاء,,leen.ali60@example.com,,date ambiguous (day/month);
+127,نور القاسم,+962790667172,عمّان,,noor.qasem83@example.com,,date ambiguous (day/month);
+128,إبراهيم الرفاعي,+962775371475,إربد,2025-12-12,ibrahim.rifai62@example.com,,
+129,سارة العمري,+962780893194,عمّان,,sara.omari37@example.com,,date ambiguous (day/month);
+130,سارة القاسم,+962796290712,السلط,2023-05-17,sara.qasem6@example.com,,
+131,مالك عودة,+962779710711,العقبة,2023-03-18,malek.odeh38@example.com,,
+132,هبة الرفاعي,+962792970572,عمّان,,,,date ambiguous (day/month);email invalid;
+133,عمر البدور,+962798818571,عمّان,2023-04-24,omar.bdour10@example.com,,
+134,آمنة الخطيب,+962778178472,مادبا,2024-05-13,amna.khatib53@example.com,,
+135,جنى البدور,+962782948470,عمّان,2023-08-17,jana.bdour62@example.com,,
+136,سامي سليمان,+962797393373,عمّان,2024-05-08,sami.suleiman97@example.com,,
+137,خالد سليمان,+962774104234,عمّان,2024-04-25,khaled.suleiman48@example.com,,
+138,عمر البدور,+962781161302,عمّان,2024-02-28,omar.bdour40@example.com,,
+139,نور سليمان,+962790063943,عمّان,2025-02-19,noor.suleiman22@example.com,,
+140,فاطمة الخطيب,+962796252760,الكرك,2023-09-19,fatima.khatib41@example.com,,
+141,لين عودة,+962799346807,جرش,2024-02-28,,C1048,email invalid;
+142,ليلى عودة,+962782441507,مادبا,,laila.odeh88@example.com,,date ambiguous (day/month);
+143,جنى الرفاعي,+962798471464,الكرك,2025-02-15,jana.rifai82@example.com,,
+144,آمنة حداد,+962782731672,الكرك,2023-03-23,amna.haddad56@example.com,,
+145,مالك الخطيب,+962785931862,عمّان,2023-06-08,malek.khatib93@example.com,,
+146,حمزة الرفاعي,+962788244583,عمّان,2025-04-13,hamza.rifai5@example.com,,
+147,مريم البدور,,إربد,2023-04-22,mariam.bdour15@example.com,,phone invalid;
+148,مريم سليمان,+962794628897,الزرقاء,2023-05-02,mariam.suleiman89@example.com,,
+149,علي الشامي,+962782385052,السلط,2023-12-28,ali.shami87@example.com,,
+150,آمنة العلي,+962771563635,إربد,2024-11-02,amna.ali67@example.com,,
+151,آمنة عودة,+962786175244,إربد,,amna.odeh31@example.com,,date ambiguous (day/month);
+152,يوسف مصطفى,,عمّان,2024-08-16,yousef.mustafa62@example.com,,phone missing;
+153,مالك عودة,+962785046694,عمّان,2024-10-05,malek.odeh80@example.com,,
+154,فاطمة العلي,+962773281556,عمّان,2025-10-28,fatima.ali72@example.com,,
+155,فاطمة العمري,+962792794019,الزرقاء,2024-04-02,fatima.omari48@example.com,,
+156,إبراهيم العمري,+962781025607,العقبة,2024-02-28,ibrahim.omari20@example.com,,
+157,إبراهيم الرفاعي,+962773499717,عمّان,,ibrahim.rifai48@example.com,,date ambiguous (day/month);
+158,نور الحسن,+962782147147,مادبا,,noor.hasan12@example.com,,date ambiguous (day/month);
+159,محمد العمري,+962772402557,عمّان,2024-12-12,mohammad.omari23@example.com,,
+160,محمد النجار,,عمّان,2023-04-24,mohammad.najjar75@example.com,,phone missing;
+161,سامي البدور,+962789340722,عمّان,,sami.bdour43@example.com,,date ambiguous (day/month);
+162,زيد العلي,+962770737504,عمّان,2023-04-20,zaid.ali75@example.com,,
+163,جنى الرفاعي,+962774449454,الزرقاء,2023-08-08,jana.rifai24@example.com,,
+164,إبراهيم البدور,+962781546999,العقبة,2024-01-12,ibrahim.bdour50@example.com,,
+165,إبراهيم الزعبي,,مادبا,2024-01-25,ibrahim.zoubi99@example.com,,phone invalid;
+166,دانة مصطفى,+962776410037,إربد,,dana.mustafa65@example.com,,date invalid;
+167,يوسف الزعبي,+962795931602,عمّان,2024-04-03,yousef.zoubi62@example.com,,
+168,نور القاسم,+962790667172,عمّان,2023-05-08,,C1127,email invalid;
+169,أسامة الزعبي,+962796111489,عمّان,2024-04-26,osama.zoubi77@example.com,,
+170,سامي العلي,+962782943480,عمّان,2024-11-03,sami.ali87@example.com,,
+171,زيد الحسن,+962799148654,عمّان,,,C1056,date ambiguous (day/month);email invalid;
+172,زيد عودة,+962798624381,عمّان,2024-03-05,zaid.odeh67@example.com,,
+173,مالك القاسم,+962794658409,عمّان,,malek.qasem66@example.com,,date invalid;
+174,نور البدور,+962780931925,عمّان,,noor.bdour80@example.com,,date ambiguous (day/month);
+175,فاطمة الحسن,+962788431413,عمّان,2025-07-10,fatima.hasan46@example.com,,
+176,مريم النجار,+962794762020,عمّان,2024-05-25,mariam.najjar30@example.com,,
+177,رنا الزعبي,+962781871326,جرش,2024-10-25,rana.zoubi48@example.com,,
+178,مالك حداد,+962781755306,السلط,2023-02-28,malek.haddad27@example.com,,
+179,محمد البدور,+962773278948,إربد,2023-10-07,mohammad.bdour53@example.com,,
+180,رنا الرفاعي,+962788688500,عمّان,2023-04-17,rana.rifai38@example.com,,
+181,خالد الخطيب,+962786183654,السلط,2024-02-02,,,email invalid;
+182,يوسف عودة,+962771590109,عمّان,2023-06-20,yousef.odeh4@example.com,,
+183,لين العلي,+962797695206,العقبة,2023-11-20,leen.ali43@example.com,,
+184,زيد البدور,+962781345117,عمّان,2023-09-01,,,email invalid;
+185,زيد النجار,+962789727611,عمّان,,zaid.najjar57@example.com,,date ambiguous (day/month);
+186,زيد النجار,+962779808453,عمّان,2025-04-05,zaid.najjar31@example.com,,
+187,سامي الشامي,+962794756710,العقبة,,sami.shami7@example.com,C1103,date ambiguous (day/month);
+188,ليلى عودة,+962784932573,إربد,2024-05-25,laila.odeh91@example.com,,
+189,هبة البدور,+962784936657,إربد,2023-01-01,hiba.bdour80@example.com,,
+190,علي العلي,+962771703981,السلط,2024-10-18,ali.ali60@example.com,,
+191,رهف البدور,+962799590294,إربد,2023-07-13,rahaf.bdour88@example.com,,
+192,هبة حداد,+962796941998,عمّان,,hiba.haddad13@example.com,C1116,date ambiguous (day/month);
+193,جنى القاسم,+962785093300,عمّان,2025-04-19,jana.qasem56@example.com,C1104,
+194,مريم سليمان,+962791021972,عمّان,2025-09-24,mariam.suleiman22@example.com,,
+195,إبراهيم عودة,+962786915246,عمّان,2025-06-26,ibrahim.odeh18@example.com,,
+196,هبة سليمان,+962789936385,عمّان,2025-05-20,hiba.suleiman62@example.com,,
+197,سامي البدور,+962784317974,عمّان,2025-08-05,sami.bdour19@example.com,,
+198,جنى العلي,+962780614590,إربد,2024-12-19,jana.ali69@example.com,,
+199,أسامة حداد,+962785020146,عمّان,2023-11-27,osama.haddad49@example.com,,
+200,عمر الشامي,+962773043483,العقبة,2024-05-18,omar.shami54@example.com,C1046,
+201,رهف مصطفى,+962777511637,مادبا,2024-11-11,rahaf.mustafa12@example.com,,
+202,محمد الخطيب,+962790165039,عمّان,2024-11-21,mohammad.khatib29@example.com,,
+203,سارة البدور,+962785340777,عمّان,2024-09-23,sara.bdour63@example.com,,
+204,نور الرفاعي,+962775354291,العقبة,2023-07-24,noor.rifai71@example.com,,
+205,أحمد البدور,+962779523542,عمّان,2025-02-28,ahmad.bdour75@example.com,,
+206,فاطمة الرفاعي,+962789205660,عمّان,2023-03-24,fatima.rifai66@example.com,,
+207,فاطمة الخطيب,+962795203480,الزرقاء,2023-04-11,fatima.khatib42@example.com,,
+208,ليلى الزعبي,+962780333653,الزرقاء,2024-05-28,laila.zoubi1@example.com,C1034,
+209,علي النجار,+962775009374,عمّان,,ali.najjar80@example.com,,date ambiguous (day/month);
+210,نور عودة,+962775572189,عمّان,,noor.odeh33@example.com,,date ambiguous (day/month);
+211,أحمد العلي,+962771925200,عمّان,2025-11-21,ahmad.ali6@example.com,,
+212,سامي العمري,+962784674501,عمّان,2024-02-03,sami.omari80@example.com,,
+213,مالك النجار,+962796136184,الكرك,,malek.najjar85@example.com,,date ambiguous (day/month);
+214,جنى مصطفى,,الزرقاء,2025-12-15,jana.mustafa72@example.com,,phone missing;
+215,دانة الزعبي,,إربد,,dana.zoubi52@example.com,,phone invalid;date ambiguous (day/month);
+216,ليلى مصطفى,+962772227918,عمّان,2025-09-17,laila.mustafa72@example.com,,
+217,دانة الرفاعي,+962773691543,مادبا,2023-11-03,dana.rifai39@example.com,,
+218,ليلى العمري,+962772870465,الكرك,2024-03-04,laila.omari1@example.com,,
+219,سامي الزعبي,+962775644868,مادبا,,sami.zoubi39@example.com,,date ambiguous (day/month);
+220,نور مصطفى,+962790169671,عمّان,2024-10-19,noor.mustafa85@example.com,,
+221,سارة النجار,+962773813413,إربد,2024-12-16,sara.najjar30@example.com,,
+222,أسامة النجار,+962781819093,عمّان,2025-07-25,osama.najjar41@example.com,,
+223,علي الزعبي,+962778309409,عمّان,2025-09-09,ali.zoubi42@example.com,,
+224,نور النجار,+962795761456,عمّان,2024-05-04,,,email invalid;
+225,فاطمة مصطفى,+962791327423,عمّان,,fatima.mustafa33@example.com,,date invalid;
+226,مالك الخطيب,+962783624677,عمّان,2024-09-22,malek.khatib85@example.com,,
+227,محمد العلي,+962792619958,عمّان,,,,date ambiguous (day/month);email invalid;
+228,مالك سليمان,+962771487740,الزرقاء,2023-01-01,malek.suleiman84@example.com,,
+229,آمنة الرفاعي,+962798045472,جرش,2024-01-03,amna.rifai25@example.com,,
+230,جنى القاسم,+962781295896,عمّان,2023-10-15,jana.qasem51@example.com,,
+231,نور النجار,+962781678684,الزرقاء,2023-06-07,noor.najjar91@example.com,,
+232,أحمد سليمان,+962781388147,عمّان,2024-02-07,ahmad.suleiman63@example.com,,
+233,أسامة مصطفى,+962797465075,عمّان,2023-08-02,osama.mustafa28@example.com,,
+234,مريم سليمان,+962788363745,عمّان,2023-05-22,mariam.suleiman4@example.com,,
+235,حمزة النجار,+962778349803,العقبة,2023-09-09,hamza.najjar55@example.com,,
+236,رنا عودة,+962774403294,الكرك,2023-11-13,rana.odeh69@example.com,,
+237,محمد النجار,+962791388131,الزرقاء,2023-04-22,mohammad.najjar75@example.com,,
+238,سامي البدور,+962789340722,عمّان,,sami.bdour43@example.com,C1161,date ambiguous (day/month);
+239,علي سليمان,+962788008374,عمّان,2023-12-17,ali.suleiman69@example.com,,
+240,سامي العلي,+962798368133,عمّان,2023-12-09,sami.ali56@example.com,,
+241,زيد النجار,,عمّان,,zaid.najjar57@example.com,C1185,phone invalid;date ambiguous (day/month);
+242,زيد مصطفى,+962781459221,الزرقاء,2025-05-11,zaid.mustafa22@example.com,,
+243,فاطمة حداد,+962775472803,جرش,,fatima.haddad89@example.com,,date ambiguous (day/month);
+244,ليلى العلي,+962785080048,الزرقاء,,laila.ali13@example.com,,date ambiguous (day/month);
+245,لين العمري,+962791886246,عمّان,2025-06-15,leen.omari35@example.com,,
+246,رهف مصطفى,+962788125551,السلط,,rahaf.mustafa84@example.com,,date ambiguous (day/month);
+247,أحمد الخطيب,+962793862336,عمّان,2024-02-08,ahmad.khatib60@example.com,,
+248,لين العلي,+962774281152,السلط,,leen.ali31@example.com,,date ambiguous (day/month);
+249,زيد مصطفى,+962774514276,الزرقاء,,zaid.mustafa88@example.com,,date ambiguous (day/month);
+250,سامي مصطفى,+962788113114,عمّان,2023-05-25,sami.mustafa17@example.com,,
+251,آمنة النجار,+962789600369,العقبة,2023-08-02,amna.najjar80@example.com,,
+252,أحمد العلي,+962777614365,عمّان,,ahmad.ali92@example.com,,date ambiguous (day/month);
+253,رهف الرفاعي,+962777405446,عمّان,2023-05-27,rahaf.rifai19@example.com,,
+254,علي العلي,+962771703981,السلط,2024-10-18,ali.ali60@example.com,C1190,
+255,جنى الزعبي,+962799657245,إربد,2025-01-28,jana.zoubi25@example.com,,
+256,رهف العلي,+962777669472,عمّان,2023-02-12,rahaf.ali51@example.com,,
+257,فاطمة الرفاعي,+962776307661,الزرقاء,2025-03-20,fatima.rifai17@example.com,,
+258,سامي حداد,+962798518601,السلط,2025-11-27,sami.haddad11@example.com,,
+259,خالد العلي,+962786981491,عمّان,2025-04-08,khaled.ali32@example.com,,
+260,ليلى البدور,+962780671048,عمّان,2025-04-17,laila.bdour45@example.com,,
+261,هبة حداد,+962793667127,عمّان,2024-03-27,hiba.haddad56@example.com,,
+262,سامي القاسم,,إربد,2025-03-27,sami.qasem39@example.com,,phone invalid;
+263,خالد الرفاعي,+962785056127,عمّان,2025-11-16,khaled.rifai98@example.com,,
+264,فاطمة العمري,+962788342990,عمّان,2024-12-15,fatima.omari43@example.com,,
+265,عمر العلي,+962776251557,العقبة,2025-04-10,omar.ali56@example.com,,
+266,أسامة البدور,+962771433397,إربد,2024-10-22,osama.bdour91@example.com,,
+267,زيد الشامي,+962785059753,عمّان,,zaid.shami81@example.com,,date ambiguous (day/month);
+268,سارة الحسن,+962774170471,السلط,2024-05-13,sara.hasan27@example.com,,
+269,هبة العلي,+962795598749,العقبة,2024-01-14,hiba.ali67@example.com,,
+270,فاطمة النجار,+962792214480,عمّان,2025-12-07,fatima.najjar34@example.com,,
+271,هبة عودة,+962796122138,مادبا,2024-09-08,hiba.odeh58@example.com,,
+272,هبة الرفاعي,+962778718129,عمّان,2023-01-02,hiba.rifai66@example.com,,
+273,إبراهيم القاسم,+962788358650,الزرقاء,2025-06-26,ibrahim.qasem62@example.com,,
+274,نور مصطفى,+962784700595,عمّان,2025-12-24,noor.mustafa43@example.com,,
+275,أحمد الخطيب,+962772100521,عمّان,,ahmad.khatib78@example.com,,date ambiguous (day/month);
+276,أحمد العلي,+962777614365,عمّان,,ahmad.ali92@example.com,C1252,date ambiguous (day/month);
+277,إبراهيم النجار,,عمّان,2024-09-21,ibrahim.najjar26@example.com,,phone invalid;
+278,ليلى العمري,+962783439095,عمّان,2025-05-26,laila.omari79@example.com,,
+279,سارة الرفاعي,+962786566755,السلط,2025-03-18,sara.rifai95@example.com,,
+280,سارة القاسم,+962770511172,إربد,,sara.qasem88@example.com,,date ambiguous (day/month);
+281,نور النجار,+962782890257,الزرقاء,2024-11-10,noor.najjar60@example.com,,
+282,رهف الحسن,+962774788783,الزرقاء,2024-09-07,rahaf.hasan58@example.com,,
+283,فاطمة البدور,,عمّان,2025-01-26,fatima.bdour48@example.com,,phone invalid;
+284,خالد الحسن,+962782955253,الزرقاء,2023-01-28,khaled.hasan30@example.com,,
+285,عمر البدور,+962798818571,عمّان,2023-04-24,omar.bdour10@example.com,C1133,
+286,يوسف الحسن,+962792539344,الكرك,2023-12-19,yousef.hasan9@example.com,,
+287,إبراهيم الرفاعي,+962775164187,عمّان,,ibrahim.rifai56@example.com,,date ambiguous (day/month);
+288,فاطمة القاسم,+962771154444,عمّان,,fatima.qasem99@example.com,,date ambiguous (day/month);
+289,لين الرفاعي,+962778202578,الزرقاء,2025-06-17,leen.rifai44@example.com,,
+290,سارة الرفاعي,+962786566755,السلط,2025-03-18,sara.rifai95@example.com,C1279,
+291,ليلى العلي,+962793231314,إربد,2025-09-11,laila.ali87@example.com,,
+292,مريم البدور,,عمّان,,mariam.bdour74@example.com,,phone invalid;date ambiguous (day/month);
+293,إبراهيم القاسم,+962789568058,عمّان,2025-06-08,,,email invalid;
+294,محمد حداد,+962797313619,الكرك,,mohammad.haddad87@example.com,,date ambiguous (day/month);
+295,لين عودة,+962795107431,الزرقاء,2024-06-07,leen.odeh66@example.com,,
+296,حمزة العمري,,إربد,2024-07-19,hamza.omari71@example.com,,phone invalid;
+297,آمنة الزعبي,,عمّان,2025-02-18,amna.zoubi49@example.com,,phone missing;
+298,فاطمة مصطفى,+962772845298,عمّان,2023-12-12,fatima.mustafa30@example.com,,
+299,سارة حداد,+962772428512,عمّان,2024-02-14,sara.haddad44@example.com,,
+300,عمر الزعبي,+962794498513,إربد,,omar.zoubi39@example.com,,date ambiguous (day/month);
+301,فاطمة القاسم,+962771953816,عمّان,2023-04-04,fatima.qasem5@example.com,,
+302,آمنة النجار,+962775223076,عمّان,2025-05-06,amna.najjar76@example.com,,
+303,مريم النجار,,السلط,2025-08-23,mariam.najjar67@example.com,,phone missing;
+304,محمد القاسم,+962773623035,عمّان,2023-08-19,mohammad.qasem50@example.com,,
+305,إبراهيم القاسم,+962789568058,عمّان,,ibrahim.qasem55@example.com,C1293,date ambiguous (day/month);
+306,دانة حداد,+962777904156,إربد,2023-07-23,,,email invalid;
+307,مالك العمري,+962797971147,الزرقاء,2023-01-24,malek.omari90@example.com,C1083,
+308,حمزة عودة,,عمّان,2024-04-22,,,phone invalid;email invalid;
+309,خالد العلي,+962786335356,الزرقاء,2024-08-07,khaled.ali73@example.com,,
+310,جنى الخطيب,+962776224464,عمّان,,jana.khatib27@example.com,,date ambiguous (day/month);
+311,نور العمري,+962774646270,العقبة,,noor.omari84@example.com,,date invalid;
+312,لين مصطفى,+962790153608,عمّان,,leen.mustafa73@example.com,,date ambiguous (day/month);
+313,فاطمة العلي,+962792108838,العقبة,2024-10-12,fatima.ali95@example.com,,
+314,محمد الحسن,+962787453783,إربد,2023-07-23,mohammad.hasan84@example.com,C1095,
+315,آمنة البدور,+962790031449,عمّان,2023-04-06,amna.bdour58@example.com,,
+316,عمر مصطفى,,الزرقاء,2023-02-25,omar.mustafa1@example.com,,phone invalid;
+317,عمر القاسم,,عمّان,2023-03-14,omar.qasem10@example.com,,phone invalid;
+318,مالك الرفاعي,+962789701687,الكرك,,malek.rifai20@example.com,,date ambiguous (day/month);
+319,آمنة الرفاعي,+962773698485,عمّان,,amna.rifai28@example.com,,date ambiguous (day/month);
+320,رنا العمري,+962772066325,إربد,2023-05-15,rana.omari66@example.com,,
+321,فاطمة العلي,+962792108838,العقبة,2024-10-12,fatima.ali95@example.com,C1313,
+322,محمد العلي,+962778062320,مادبا,2023-01-20,mohammad.ali71@example.com,,
+323,هبة سليمان,+962793393544,عمّان,2023-10-15,hiba.suleiman86@example.com,,
+324,جنى الحسن,+962777414333,الزرقاء,2024-08-28,jana.hasan49@example.com,,
+325,أحمد العلي,+962787172795,جرش,2025-05-19,ahmad.ali21@example.com,,
+326,ليلى الحسن,,عمّان,2023-04-21,laila.hasan40@example.com,,phone missing;
+327,زيد النجار,+962799189916,الزرقاء,2024-03-28,zaid.najjar65@example.com,,
+328,حمزة الحسن,+962777182469,عمّان,2023-12-03,hamza.hasan95@example.com,,
+329,دانة القاسم,+962792563480,عمّان,,,,date ambiguous (day/month);email invalid;
+330,سامي الشامي,+962785183265,الزرقاء,2023-11-07,sami.shami79@example.com,,
+331,آمنة حداد,+962773410826,إربد,2025-02-16,amna.haddad75@example.com,,
+332,دانة الحسن,+962771010793,الزرقاء,2023-02-25,dana.hasan22@example.com,,
+333,مالك حداد,+962799351862,الزرقاء,2023-10-15,malek.haddad99@example.com,C1045,
+334,عمر الرفاعي,+962781601755,السلط,2024-02-21,omar.rifai47@example.com,,
+335,إبراهيم النجار,+962781669348,عمّان,,ibrahim.najjar89@example.com,,date ambiguous (day/month);
+336,مالك حداد,,عمّان,2025-06-09,malek.haddad2@example.com,,phone missing;
+337,محمد الخطيب,+962770193867,الكرك,2025-10-21,mohammad.khatib27@example.com,,
+338,أسامة سليمان,+962788598636,عمّان,2023-07-17,osama.suleiman35@example.com,,
+339,ليلى البدور,+962790565616,عمّان,,laila.bdour47@example.com,,date ambiguous (day/month);
+340,سامي الشامي,+962790855471,عمّان,2024-03-28,sami.shami86@example.com,C1110,
+341,ليلى مصطفى,+962797417026,العقبة,,laila.mustafa76@example.com,,date ambiguous (day/month);
+342,دانة الرفاعي,+962773691543,مادبا,,dana.rifai39@example.com,C1217,date ambiguous (day/month);
+343,أسامة النجار,+962773356119,مادبا,2023-08-15,osama.najjar74@example.com,,
+344,خالد النجار,+962799575513,عمّان,,khaled.najjar27@example.com,,date ambiguous (day/month);
+345,دانة البدور,+962782572385,عمّان,2025-04-07,dana.bdour30@example.com,,
+346,عمر العلي,+962780741374,الزرقاء,2024-08-15,omar.ali60@example.com,,
+347,علي العمري,+962783551505,إربد,,,,date ambiguous (day/month);email invalid;
+348,إبراهيم القاسم,+962773843823,إربد,2023-10-24,ibrahim.qasem93@example.com,,
+349,عمر البدور,+962797733087,عمّان,2025-06-23,omar.bdour39@example.com,,
+350,مالك سليمان,+962773969372,إربد,2023-07-17,malek.suleiman21@example.com,,
+351,مريم العلي,+962796883106,عمّان,2023-11-28,mariam.ali37@example.com,,
+352,لين الشامي,+962770626116,إربد,2024-08-25,leen.shami21@example.com,,
+353,ليلى حداد,+962775267674,العقبة,,laila.haddad36@example.com,,date ambiguous (day/month);
+354,يوسف الزعبي,+962788245040,عمّان,2025-09-18,yousef.zoubi25@example.com,,
+355,سامي العلي,+962783041452,عمّان,2025-09-09,sami.ali11@example.com,,
+356,إبراهيم مصطفى,+962795565270,الزرقاء,,ibrahim.mustafa15@example.com,,date ambiguous (day/month);
+357,مالك النجار,+962786904177,إربد,2025-09-05,malek.najjar3@example.com,,
+358,رهف الحسن,+962796255825,مادبا,2024-05-18,rahaf.hasan19@example.com,,
+359,مالك العمري,+962784091031,عمّان,2024-07-26,malek.omari33@example.com,,
+360,زيد الشامي,+962778331258,عمّان,2023-06-09,,C1060,email invalid;
+361,سامي النجار,+962782361078,إربد,2023-07-04,sami.najjar10@example.com,C1028,
+362,دانة الزعبي,+962781758738,إربد,,dana.zoubi52@example.com,C1215,date ambiguous (day/month);
+363,إبراهيم الحسن,+962786826991,السلط,2023-12-22,ibrahim.hasan43@example.com,,
+364,عمر العلي,+962795798682,إربد,,omar.ali57@example.com,,date ambiguous (day/month);
+365,يوسف حداد,+962781000857,عمّان,2023-10-21,,,email invalid;
+366,عمر العلي,+962774093056,الزرقاء,2023-10-10,omar.ali10@example.com,,
+367,علي الرفاعي,+962788443203,إربد,2024-08-22,ali.rifai63@example.com,,
+368,خالد مصطفى,+962799219164,عمّان,2025-02-18,khaled.mustafa2@example.com,,
+369,هبة الحسن,+962796886675,عمّان,2025-06-15,hiba.hasan2@example.com,,
+370,هبة الرفاعي,+962771196671,عمّان,2025-09-08,hiba.rifai58@example.com,,
+371,نور الشامي,+962770290115,عمّان,2023-10-24,noor.shami35@example.com,,
+372,حمزة الحسن,+962777182469,عمّان,,hamza.hasan95@example.com,C1328,date ambiguous (day/month);
+373,رنا النجار,+962772925074,عمّان,,rana.najjar32@example.com,,date ambiguous (day/month);
+374,مريم الزعبي,+962792083124,عمّان,2023-05-21,mariam.zoubi40@example.com,,
+375,خالد الحسن,+962782955253,الزرقاء,2023-01-28,khaled.hasan30@example.com,C1284,
+376,لين البدور,+962774641845,إربد,,leen.bdour90@example.com,,date ambiguous (day/month);
+377,إبراهيم مصطفى,,عمّان,2025-04-11,ibrahim.mustafa48@example.com,,phone invalid;
+378,إبراهيم الحسن,+962771837399,مادبا,2024-02-02,ibrahim.hasan56@example.com,,
+379,فاطمة مصطفى,+962771713970,السلط,,,,date ambiguous (day/month);email invalid;
+380,رنا حداد,+962795025990,عمّان,,rana.haddad16@example.com,,date ambiguous (day/month);
+381,فاطمة النجار,+962772704937,الزرقاء,2023-01-12,fatima.najjar96@example.com,,
+382,إبراهيم النجار,+962790278272,عمّان,2024-04-05,ibrahim.najjar4@example.com,,
+383,ليلى مصطفى,+962787632371,السلط,,laila.mustafa32@example.com,,date invalid;
+384,لين الشامي,+962786122202,إربد,2024-11-05,leen.shami79@example.com,,
+385,محمد القاسم,+962786683645,العقبة,2024-05-19,mohammad.qasem47@example.com,,
+386,هبة الرفاعي,+962775571271,عمّان,,hiba.rifai92@example.com,,date ambiguous (day/month);
+387,سارة العمري,+962794048684,عمّان,2023-02-17,sara.omari2@example.com,,
+388,مريم العلي,,العقبة,,mariam.ali77@example.com,,phone invalid;date ambiguous (day/month);
+389,فاطمة الشامي,+962790534468,إربد,2024-11-08,fatima.shami59@example.com,,
+390,ليلى سليمان,+962792805377,عمّان,2024-07-15,laila.suleiman28@example.com,,
+391,زيد الخطيب,+962774319554,عمّان,,zaid.khatib96@example.com,,date ambiguous (day/month);
+392,ليلى الشامي,+962787977478,عمّان,2025-09-05,laila.shami65@example.com,,
+393,أسامة الزعبي,+962799431200,العقبة,,osama.zoubi24@example.com,,date ambiguous (day/month);
+394,فاطمة الخطيب,+962787342075,عمّان,,fatima.khatib92@example.com,,date ambiguous (day/month);
+395,إبراهيم البدور,+962781792679,عمّان,,ibrahim.bdour15@example.com,,date ambiguous (day/month);
+396,ليلى الزعبي,,عمّان,2025-01-12,laila.zoubi71@example.com,,phone invalid;
+397,يوسف حداد,+962782456241,العقبة,2023-11-28,yousef.haddad47@example.com,,
+398,علي عودة,+962795452970,العقبة,,ali.odeh67@example.com,,date ambiguous (day/month);
+399,زيد الخطيب,+962775779542,إربد,2023-01-15,zaid.khatib97@example.com,,
+400,فاطمة الرفاعي,+962793783256,عمّان,2024-09-21,fatima.rifai17@example.com,,
+401,رنا الخطيب,+962785935360,عمّان,2024-10-16,rana.khatib39@example.com,,
+402,يوسف الخطيب,+962794057300,مادبا,2024-04-04,yousef.khatib90@example.com,,
+403,إبراهيم الخطيب,+962791305615,إربد,2024-11-25,ibrahim.khatib96@example.com,,
+404,جنى مصطفى,+962775081153,عمّان,2025-03-15,jana.mustafa36@example.com,,
+405,فاطمة الحسن,+962771658689,عمّان,2023-07-16,fatima.hasan52@example.com,,
+406,محمد البدور,+962773680485,العقبة,2024-02-03,mohammad.bdour29@example.com,,
+407,حمزة عودة,+962784323194,إربد,2024-12-15,hamza.odeh37@example.com,,
+408,زيد العلي,,الزرقاء,2025-04-16,zaid.ali11@example.com,,phone missing;
+409,آمنة البدور,+962784903112,العقبة,2025-10-10,amna.bdour85@example.com,,
+410,علي حداد,+962794381372,الزرقاء,2024-06-22,ali.haddad52@example.com,,
+411,عمر الشامي,,العقبة,2025-01-08,omar.shami47@example.com,,phone invalid;
+412,علي الخطيب,+962787236701,عمّان,2024-06-15,ali.khatib61@example.com,,
+413,سامي سليمان,+962792149562,الزرقاء,,sami.suleiman48@example.com,,date ambiguous (day/month);
+414,علي البدور,+962785661359,مادبا,,ali.bdour39@example.com,,date ambiguous (day/month);
+415,يوسف الزعبي,+962795931602,عمّان,2024-04-03,,C1167,email invalid;
+416,هبة مصطفى,+962798132743,إربد,2024-01-19,hiba.mustafa77@example.com,,
+417,حمزة الحسن,+962779657249,الزرقاء,2023-12-17,hamza.hasan81@example.com,,
+418,أحمد الشامي,,عمّان,,ahmad.shami64@example.com,,phone invalid;date ambiguous (day/month);
+419,أسامة النجار,+962793363387,عمّان,2023-01-26,,,email invalid;
+420,خالد النجار,+962793253659,عمّان,2025-12-22,khaled.najjar69@example.com,,
+421,علي حداد,+962774685158,مادبا,2024-07-21,ali.haddad9@example.com,,
+422,لين سليمان,+962770313007,عمّان,2023-04-25,leen.suleiman87@example.com,,
+423,علي الرفاعي,+962785513781,عمّان,2025-12-13,ali.rifai61@example.com,C1004,
+424,يوسف حداد,+962783898692,إربد,2023-05-21,yousef.haddad7@example.com,,
+425,نور القاسم,+962785875901,العقبة,2023-11-09,noor.qasem18@example.com,,
+426,مالك العمري,+962796284838,مادبا,,malek.omari81@example.com,,date ambiguous (day/month);
+427,عمر حداد,+962793703518,الزرقاء,2024-11-23,omar.haddad61@example.com,,
+428,زيد الحسن,+962782502487,الزرقاء,2025-07-25,zaid.hasan10@example.com,,
+429,محمد العمري,+962774844260,عمّان,2024-10-21,mohammad.omari75@example.com,,
+430,حمزة العلي,+962770986840,عمّان,2023-03-03,hamza.ali90@example.com,,
+431,حمزة الحسن,,عمّان,2023-03-22,hamza.hasan74@example.com,,phone invalid;
+432,مريم الخطيب,+962787513613,الزرقاء,2023-03-23,mariam.khatib83@example.com,,
+433,رنا البدور,,عمّان,2023-04-26,rana.bdour12@example.com,,phone invalid;
+434,سارة الحسن,,إربد,2023-08-11,sara.hasan79@example.com,,phone missing;
+435,إبراهيم النجار,+962776661211,عمّان,2023-05-21,ibrahim.najjar13@example.com,,
+436,حمزة حداد,+962788758188,عمّان,2024-04-26,hamza.haddad97@example.com,,
+437,عمر الزعبي,+962794079266,السلط,2025-05-24,omar.zoubi76@example.com,,
+438,حمزة العمري,+962772362197,العقبة,2024-10-22,hamza.omari29@example.com,,
+439,فاطمة الحسن,+962771658689,عمّان,2023-07-16,fatima.hasan52@example.com,C1405,
+440,علي الزعبي,+962773069302,العقبة,2024-05-17,ali.zoubi84@example.com,,
+441,فاطمة النجار,+962778609139,جرش,2025-10-13,fatima.najjar7@example.com,,
+442,يوسف العمري,+962797220327,عمّان,2025-03-28,yousef.omari86@example.com,,
+443,لين الرفاعي,+962770002602,إربد,2024-08-09,leen.rifai91@example.com,,
+444,أسامة البدور,+962797190726,الزرقاء,2025-04-23,osama.bdour84@example.com,,
+445,زيد الرفاعي,+962779179620,عمّان,2025-04-04,zaid.rifai82@example.com,,
+446,علي النجار,+962775009374,عمّان,2023-07-03,ali.najjar80@example.com,C1209,
+447,علي الرفاعي,+962786203984,الزرقاء,,ali.rifai26@example.com,,date ambiguous (day/month);
+448,رنا سليمان,,الزرقاء,,rana.suleiman34@example.com,C1053,phone invalid;date ambiguous (day/month);
+449,أحمد الحسن,,عمّان,,ahmad.hasan69@example.com,,phone missing;date ambiguous (day/month);
+450,إبراهيم عودة,+962773078309,جرش,2023-02-09,ibrahim.odeh11@example.com,,
+451,أحمد النجار,+962779260026,عمّان,2025-06-24,ahmad.najjar15@example.com,,
+452,مريم الشامي,+962791250090,الزرقاء,2024-02-17,mariam.shami62@example.com,,
+453,دانة الرفاعي,,عمّان,2025-10-06,dana.rifai77@example.com,C1088,phone missing;
+454,رهف حداد,+962792359852,عمّان,2023-05-24,rahaf.haddad14@example.com,,
+455,رنا الخطيب,+962786161565,عمّان,2025-07-21,rana.khatib20@example.com,,
+456,مالك العلي,+962797848564,عمّان,2024-09-14,malek.ali50@example.com,,
+457,لين الشامي,+962789347833,السلط,2025-03-23,leen.shami34@example.com,,
+458,رهف البدور,+962786820882,عمّان,2025-07-06,rahaf.bdour89@example.com,,
+459,آمنة الحسن,+962799394828,عمّان,2024-11-20,amna.hasan24@example.com,,
+460,نور حداد,,السلط,2024-06-26,noor.haddad77@example.com,,phone missing;
+461,أسامة مصطفى,+962785545919,إربد,2025-02-16,osama.mustafa58@example.com,,
+462,علي حداد,+962783207302,جرش,2023-02-20,ali.haddad48@example.com,,
+463,هبة الرفاعي,+962778718129,عمّان,,hiba.rifai66@example.com,C1272,date ambiguous (day/month);
+464,مالك عودة,+962792179613,العقبة,2023-01-13,malek.odeh73@example.com,,
+465,رنا حداد,+962778583825,عمّان,2023-03-27,rana.haddad85@example.com,,
+466,أسامة سليمان,+962784241131,عمّان,2024-09-18,osama.suleiman16@example.com,,
+467,محمد البدور,+962775659935,العقبة,2023-09-18,mohammad.bdour52@example.com,C1109,
+468,حمزة الحسن,+962770758669,عمّان,2025-11-22,hamza.hasan96@example.com,,
+469,لين القاسم,+962792889093,عمّان,2023-03-21,leen.qasem47@example.com,,
+470,أحمد العلي,+962770954185,إربد,2024-10-10,ahmad.ali76@example.com,,
+471,مريم الخطيب,+962780141931,عمّان,2023-08-01,mariam.khatib44@example.com,,
+472,سارة حداد,+962797924635,عمّان,2023-02-23,sara.haddad27@example.com,,
+473,ليلى حداد,+962771912489,إربد,2025-08-14,laila.haddad60@example.com,,
+474,أسامة الخطيب,+962794712134,عمّان,2024-05-01,osama.khatib45@example.com,,
+475,فاطمة القاسم,+962795941767,عمّان,2025-06-01,fatima.qasem46@example.com,,
+476,مالك الزعبي,+962784460495,عمّان,,,,date invalid;email invalid;
+477,دانة العمري,+962784434002,إربد,2025-06-15,dana.omari85@example.com,,
+478,أحمد حداد,+962788240946,العقبة,,ahmad.haddad35@example.com,C1014,date ambiguous (day/month);
+479,سارة حداد,+962778810112,جرش,2024-08-20,sara.haddad56@example.com,C1075,
+480,سارة العمري,+962797125905,عمّان,2025-01-04,,,email invalid;
+481,هبة مصطفى,+962791232276,عمّان,2023-08-16,hiba.mustafa25@example.com,C1015,
+482,ليلى حداد,+962780789078,العقبة,2025-01-15,laila.haddad57@example.com,,
+483,رهف الخطيب,+962789060048,عمّان,2024-07-27,,,email invalid;
+484,عمر النجار,,عمّان,2025-04-17,omar.najjar11@example.com,,phone missing;
+485,نور الرفاعي,,عمّان,2023-11-22,noor.rifai16@example.com,C1067,phone missing;
+486,رنا الزعبي,+962781871326,جرش,2024-10-25,rana.zoubi48@example.com,C1177,
+487,مالك الزعبي,+962775587239,جرش,2025-01-25,malek.zoubi20@example.com,,
+488,أحمد الرفاعي,+962771299672,الزرقاء,,ahmad.rifai79@example.com,,date ambiguous (day/month);
+489,رهف الخطيب,+962784492790,عمّان,2025-12-15,rahaf.khatib61@example.com,C1112,
+490,زيد الرفاعي,,عمّان,2025-12-15,zaid.rifai32@example.com,,phone missing;
+491,رهف عودة,+962779035072,عمّان,2023-05-22,rahaf.odeh4@example.com,,
+492,خالد القاسم,+962780924061,الزرقاء,2023-06-07,khaled.qasem85@example.com,,
+493,رنا العمري,+962778210565,عمّان,2025-02-15,rana.omari21@example.com,,
+494,مالك النجار,+962770999341,عمّان,2023-04-16,malek.najjar76@example.com,,
+495,محمد البدور,+962773358519,عمّان,2025-10-14,mohammad.bdour4@example.com,,
+496,جنى الخطيب,+962795622777,جرش,2025-06-04,jana.khatib71@example.com,,
+497,زيد العلي,+962776638470,عمّان,2025-12-13,zaid.ali1@example.com,,
+498,دانة البدور,+962796402707,العقبة,,dana.bdour24@example.com,,date ambiguous (day/month);
+499,سامي الرفاعي,+962771412690,عمّان,2024-05-21,sami.rifai30@example.com,,
+500,محمد الخطيب,+962799776672,مادبا,2024-07-16,mohammad.khatib18@example.com,,

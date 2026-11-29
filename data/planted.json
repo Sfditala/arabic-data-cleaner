@@ -1,0 +1,15 @@
+{
+ "duplicates": 40,
+ "duplicates_english_name": 10,
+ "city_variants": 432,
+ "phones_reformatted": 396,
+ "phones_invalid": 27,
+ "phones_arabic_digits": 64,
+ "dates_reformatted": 219,
+ "dates_ambiguous": 97,
+ "dates_invalid": 8,
+ "emails_invalid": 28,
+ "extra_spaces": 43,
+ "empty_phone": 19,
+ "duplicates_findable_by_phone": 33
+}
