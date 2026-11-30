@@ -17,6 +17,11 @@ const steps = (plan.steps || []).filter((s) => {
     const m = s.args?.mapping || {};
     for (const k of Object.keys(m)) if (!seen[s.column]?.has(k)) { delete m[k]; dropped.push(`mapping «${k}» in ${s.column}: not in the file`); }
     if (!Object.keys(m).length) return false;
+    // Every value in the file that the AI did not map is kept as it is, and saved in the recipe as known:
+    // next month it is not reported as new. The owner sees the list in the plan email.
+    const targets = new Set(Object.values(m).map((v) => v.trim()));
+    s.kept_as_is = [...new Set([...(seen[s.column] || [])].map((v) => v.trim()))].filter((v) => v && !(v in m) && !Object.keys(m).some((k) => k.trim() === v) && !targets.has(v));
+    for (const v of s.kept_as_is) m[v] = v;
   }
   if (s.op === 'dedupe') {
     // A column where every row is different (an ID) can never find a duplicate: matching on it is a no-op
@@ -27,7 +32,7 @@ const steps = (plan.steps || []).filter((s) => {
   return true;
 });
 const clean = { summary_ar: plan.summary_ar, steps };
-const li = steps.map((s, i) => `<li><b>${s.column === '*' ? 'كل الأعمدة' : s.column}</b>: ${s.why_ar || s.op}${s.op === 'unify_values' ? ` <span style="color:#777">(${Object.keys(s.args.mapping).length} شكل ← اسم واحد)</span>` : ''}</li>`).join('');
+const li = steps.map((s, i) => `<li><b>${s.column === '*' ? 'كل الأعمدة' : s.column}</b>: ${s.why_ar || s.op}${s.op === 'unify_values' ? ` <span style="color:#777">(${new Set(Object.values(s.args.mapping)).size} اسم موحّد)</span>${s.kept_as_is?.length ? `<br><span style="color:#b26a00">رح تضل زي ما هي: ${s.kept_as_is.join('، ')}</span>` : ''}` : ''}</li>`).join('');
 const html = `<div dir="rtl" style="font-family:Tahoma,Arial,sans-serif;max-width:600px">
   <h2 style="margin:0 0 8px">خطة تنظيف ملف ${prof.client}</h2>
   <p>${prof.row_count} سطر · ${prof.columns.length} عمود</p>

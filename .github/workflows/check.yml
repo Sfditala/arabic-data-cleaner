@@ -1,0 +1,18 @@
+name: check
+on: [push, pull_request]
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+      - run: npm install --no-audit --no-fund
+      - run: node dev/build.mjs && git diff --exit-code workflow.json
+      - run: node scripts/check-clean.mjs
+      - run: node dev/run-local.mjs
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: pip install -r cleaner/requirements.txt && python -m pytest cleaner/tests -q

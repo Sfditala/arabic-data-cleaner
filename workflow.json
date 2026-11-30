@@ -1,0 +1,1074 @@
+{
+  "name": "Arabic data cleaner",
+  "nodes": [
+    {
+      "id": "e0b99ed2-a4ba-084e-c91c-5786616000fc",
+      "name": "Upload file",
+      "type": "n8n-nodes-base.formTrigger",
+      "typeVersion": 2.7,
+      "position": [
+        100,
+        300
+      ],
+      "parameters": {
+        "formTitle": "نظّف ملف العملاء",
+        "formDescription": "ارفع ملف العملاء (CSV). أول ملف: رح يوصلك إيميل فيه خطة التنظيف، وما في شي بيتغيّر قبل موافقتك. الملفات اللي بعده بتتنظّف بنفس الوصفة لحالها.",
+        "formFields": {
+          "values": [
+            {
+              "fieldLabel": "اسم العميل / المشروع",
+              "fieldName": "client",
+              "fieldType": "text",
+              "requiredField": true
+            },
+            {
+              "fieldLabel": "ملف العملاء (CSV)",
+              "fieldName": "file",
+              "fieldType": "file",
+              "multipleFiles": false,
+              "acceptFileTypes": ".csv",
+              "requiredField": true
+            }
+          ]
+        },
+        "responseMode": "onReceived",
+        "options": {
+          "path": "clean-customers",
+          "buttonLabel": "ارفع",
+          "respondWithOptions": {
+            "values": {
+              "respondWith": "text",
+              "formSubmittedText": "وصل الملف. رح يوصلك إيميل خلال دقيقة."
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "c5189a3c-4836-7128-01e9-abdec6aa477b",
+      "name": "Read file",
+      "type": "n8n-nodes-base.extractFromFile",
+      "typeVersion": 1.2,
+      "position": [
+        300,
+        300
+      ],
+      "parameters": {
+        "operation": "csv",
+        "binaryPropertyName": "={{ Object.keys($binary)[0] }}",
+        "options": {
+          "includeEmptyCells": true,
+          "readAsString": true
+        }
+      }
+    },
+    {
+      "id": "20244853-b5fb-b641-f6dc-21dd3449a0a9",
+      "name": "Demo: month 1 (500 customers)",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        100,
+        450
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "a073e90f-23ac-1b00-ba26-0bb437ffd340",
+      "name": "Download month 1",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        450
+      ],
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/Sfditala/arabic-data-cleaner/main/data/customers.csv",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "29b0d966-c578-f14c-966b-ac59f0380236",
+      "name": "Demo: month 2 (saved recipe)",
+      "type": "n8n-nodes-base.manualTrigger",
+      "typeVersion": 1,
+      "position": [
+        100,
+        600
+      ],
+      "parameters": {}
+    },
+    {
+      "id": "24ceb427-411e-1e32-d99a-791d422df017",
+      "name": "Download month 2",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        300,
+        600
+      ],
+      "parameters": {
+        "url": "https://raw.githubusercontent.com/Sfditala/arabic-data-cleaner/main/data/customers-month2.csv",
+        "options": {
+          "response": {
+            "response": {
+              "responseFormat": "file"
+            }
+          }
+        }
+      }
+    },
+    {
+      "id": "d1cf53ac-0f9e-e430-ac7b-c3fa8907320d",
+      "name": "Config",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        500,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// ============================================================\n//  ⚙️ CONFIG: the only node you need to edit\n// ============================================================\nreturn [{\n  json: {\n    // Whose file this is: the form's answer, or the demo store. The saved recipe is looked up by this name.\n    client: $('Upload file').isExecuted ? String($('Upload file').first().json.client || '').trim() : 'متجر تجريبي',\n\n    // Supabase: approved plans are saved as recipes, one per client. The key is in the credential.\n    supabase_url: 'https://YOUR_PROJECT.supabase.co',\n\n    // Who approves the plan and gets the result (demo: you)\n    notify_email: 'YOUR_EMAIL',\n\n    // First file from a client: the plan is emailed and nothing changes until it is approved.\n    // Set to false only to test the whole run without clicking the link.\n    ask_approval: true,\n\n    sample_rows: 20,          // the AI sees this many rows, never the whole file\n\n    // The only steps a plan may contain. Anything else the AI suggests is dropped.\n    allowed_ops: ['trim', 'arabic_digits_to_latin', 'normalize_phone', 'unify_values', 'parse_date', 'validate_email', 'dedupe'],\n  },\n}];\n"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "5dcce4d7-2d17-27f2-e2a7-6f7f3d6c0449",
+      "name": "Find saved recipe",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        700,
+        300
+      ],
+      "parameters": {
+        "method": "GET",
+        "url": "={{ $('Config').first().json.supabase_url }}/rest/v1/cleaning_recipes?client=eq.{{ encodeURIComponent($('Config').first().json.client) }}&status=eq.approved&order=version.desc&limit=1",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "supabaseApi",
+        "options": {}
+      },
+      "executeOnce": true,
+      "alwaysOutputData": true,
+      "credentials": {
+        "supabaseApi": {
+          "name": "Supabase"
+        }
+      }
+    },
+    {
+      "id": "83da050d-2090-06eb-f4de-d67309ea84af",
+      "name": "Has a recipe?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        900,
+        300
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "leftValue": "={{ !!$json.id }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "7fb88d2d-f293-f131-3256-0d1167ded270",
+      "name": "Plan to run",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// Which plan runs: the one just approved (a client's first file), or the client's saved recipe (every\n// file after that, with no one approving). A recipe never guesses: a column it has never seen is left\n// as it is and reported.\nconst fileCols = Object.keys($('Read file').first().json);\nlet plan, mode, recipe, alerts = [];\nif ($('Check plan').isExecuted) {\n  mode = 'first';\n  plan = $('Check plan').first().json.plan;\n  recipe = $('Save draft recipe').first().json;\n} else {\n  mode = 'recipe';\n  recipe = $('Find saved recipe').first().json;\n  plan = recipe.plan;\n  const known = new Set(recipe.columns || []);\n  for (const c of fileCols) if (!known.has(c)) alerts.push(`عمود جديد «${c}» ما كان بالملف الأول: ما انلمس`);\n  for (const c of known) if (!fileCols.includes(c)) alerts.push(`العمود «${c}» مش موجود بهالملف`);\n}\nreturn [{ json: { mode, client: recipe.client, recipe_id: recipe.id, version: recipe.version, runs: recipe.runs || 0, plan, alerts } }];\n"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "59070605-a106-368d-2ebb-8623cbe7dd5d",
+      "name": "Profile columns",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1100,
+        450
+      ],
+      "parameters": {
+        "jsCode": "// Profiles every column so the AI can plan without reading the file: how full it is, how many\n// different values, the most common ones, which characters appear. Plus a small sample of rows.\n// The AI gets this and the sample only, never the whole file.\nconst cfg = $('Config').first().json;\nconst rows = $('Read file').all().map((i) => i.json);\nconst cols = Object.keys(rows[0] || {});\nconst IND = /[٠-٩]/, AR = /[؀-ۿ]/, LAT = /[A-Za-z]/;\nconst profile = cols.map((c) => {\n  const vals = rows.map((r) => String(r[c] ?? ''));\n  const filled = vals.filter((v) => v.trim() !== '');\n  const freq = {};\n  for (const v of filled) freq[v] = (freq[v] || 0) + 1;\n  // A column with few different values (a city, a gender) is sent whole, so every spelling can be mapped.\n  // A column with many (names, phones) only shows its 15 most common values.\n  const sorted = Object.entries(freq).sort((a, b) => b[1] - a[1]);\n  const top = (sorted.length <= 60 ? sorted : sorted.slice(0, 15)).map(([value, count]) => ({ value, count }));\n  const share = (re) => Math.round((filled.filter((v) => re.test(v)).length / Math.max(1, filled.length)) * 100);\n  return { column: c, filled_pct: Math.round((filled.length / Math.max(1, rows.length)) * 100), distinct: Object.keys(freq).length, top,\n    pct_arabic_digits: share(IND), pct_arabic_letters: share(AR), pct_latin_letters: share(LAT),\n    pct_leading_or_double_spaces: share(/^\\s|\\s$|\\s{2,}/) };\n});\n// A fixed, spread-out sample: every k-th row, so it is the same each run\nconst k = Math.max(1, Math.floor(rows.length / cfg.sample_rows));\nconst sample = rows.filter((_, i) => i % k === 0).slice(0, cfg.sample_rows);\nconst client = cfg.client;\nreturn [{ json: { client, row_count: rows.length, columns: cols, profile, sample,\n  prompt: JSON.stringify({ row_count: rows.length, profile, sample }) } }];\n"
+      }
+    },
+    {
+      "id": "f465978b-21ba-4433-4121-553de28431e3",
+      "name": "Plan the cleaning (AI)",
+      "type": "@n8n/n8n-nodes-langchain.googleGemini",
+      "typeVersion": 1.2,
+      "position": [
+        1300,
+        450
+      ],
+      "parameters": {
+        "resource": "text",
+        "operation": "message",
+        "modelId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "models/gemini-3-flash-preview"
+        },
+        "messages": {
+          "values": [
+            {
+              "role": "user",
+              "content": "={{ $json.prompt }}"
+            }
+          ]
+        },
+        "simplify": true,
+        "jsonOutput": true,
+        "options": {
+          "systemMessage": "You plan how to clean a customer file from Jordan. You do NOT clean it: Python code will run your plan on every row.\nYou get a profile of each column (how full, distinct values, the most common values, which characters appear) and a small sample of rows. You never see the whole file.\n\nReturn only JSON:\n{\"summary_ar\": \"<2 sentences in simple Jordanian Arabic for the business owner: what is wrong with this file>\",\n \"steps\": [ {\"column\": \"<column name or *>\", \"op\": \"<one of the allowed ops>\", \"args\": {...}, \"why_ar\": \"<one short sentence in Arabic, no jargon>\"} ]}\n\nAllowed ops, and their args:\n- trim: {}                                   remove spaces at the ends and double spaces inside\n- arabic_digits_to_latin: {}                 ٠١٢٣ → 0123\n- normalize_phone: {\"country\": \"JO\"}         any local or international format → +9627XXXXXXXX; anything else goes to review\n- unify_values: {\"mapping\": {\"<variant>\": \"<the right value>\", ...}}   only variants you can SEE in the profile; never invent values\n- parse_date: {\"output\": \"YYYY-MM-DD\", \"if_ambiguous\": \"review\"}      day/month that could be either goes to review, never guessed\n- validate_email: {}                         invalid emails go to review, they are not \"fixed\"\n- dedupe: {\"match_on\": [\"<column>\", ...], \"keep\": \"first\"}            the same customer twice. match_on = what identifies a person (a phone, an email), never an ID column that is different on every row. Do not match on a name: the same person is often written once in Arabic and once in English (محمد العلي / Mohammad Al-Ali)\n\nRules:\n- Use only these ops. If a problem needs something else, mention it in summary_ar and leave it.\n- unify_values: the right value is the most common correct spelling you see. Map every variant in the profile's top values.\n- Order: arabic_digits_to_latin and trim first, dedupe last.\n",
+          "maxOutputTokens": 8000,
+          "temperature": 0,
+          "thinkingBudget": 0
+        }
+      },
+      "retryOnFail": true,
+      "maxTries": 3,
+      "waitBetweenTries": 3000,
+      "credentials": {
+        "googlePalmApi": {
+          "name": "n8n free credits (Gemini)"
+        }
+      }
+    },
+    {
+      "id": "2c24d694-ec60-48ea-3dac-fee4ad1e54b2",
+      "name": "Check plan",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1500,
+        450
+      ],
+      "parameters": {
+        "jsCode": "// The AI proposed a plan. Code checks it before anyone sees it: only allowed ops, only real columns,\n// and a mapping may only use values that actually appear in the file. Then the approval email.\nconst cfg = $('Config').first().json;\nconst prof = $('Profile columns').first().json;\nconst j = $input.first().json;\nconst parts = j.content?.parts || j.candidates?.[0]?.content?.parts;\nlet plan = { summary_ar: '', steps: [] };\ntry { const t = Array.isArray(parts) ? parts.map((p) => p.text || '').join('') : String(j.text ?? '');\n  plan = JSON.parse(t.slice(t.indexOf('{'), t.lastIndexOf('}') + 1)); } catch (e) { plan.summary_ar = 'الذكاء الاصطناعي ما رجّع خطة مفهومة.'; }\nconst cols = new Set(prof.columns);\nconst seen = Object.fromEntries(prof.profile.map((p) => [p.column, new Set(p.top.map((t) => t.value))]));\nconst dropped = [];\nconst steps = (plan.steps || []).filter((s) => {\n  if (!cfg.allowed_ops.includes(s.op)) { dropped.push(`${s.op}: not an allowed step`); return false; }\n  if (s.column !== '*' && !cols.has(s.column)) { dropped.push(`${s.op} on «${s.column}»: no such column`); return false; }\n  if (s.op === 'unify_values') {\n    const m = s.args?.mapping || {};\n    for (const k of Object.keys(m)) if (!seen[s.column]?.has(k)) { delete m[k]; dropped.push(`mapping «${k}» in ${s.column}: not in the file`); }\n    if (!Object.keys(m).length) return false;\n    // Every value in the file that the AI did not map is kept as it is, and saved in the recipe as known:\n    // next month it is not reported as new. The owner sees the list in the plan email.\n    const targets = new Set(Object.values(m).map((v) => v.trim()));\n    s.kept_as_is = [...new Set([...(seen[s.column] || [])].map((v) => v.trim()))].filter((v) => v && !(v in m) && !Object.keys(m).some((k) => k.trim() === v) && !targets.has(v));\n    for (const v of s.kept_as_is) m[v] = v;\n  }\n  if (s.op === 'dedupe') {\n    // A column where every row is different (an ID) can never find a duplicate: matching on it is a no-op\n    const byCol = Object.fromEntries(prof.profile.map((p) => [p.column, p]));\n    const useless = (s.args?.match_on || []).filter((c) => byCol[c] && byCol[c].distinct === prof.row_count);\n    if (!(s.args?.match_on || []).length || useless.length) { dropped.push(`dedupe on «${useless.join(', ') || 'nothing'}»: every row is different there, so no duplicate could be found`); return false; }\n  }\n  return true;\n});\nconst clean = { summary_ar: plan.summary_ar, steps };\nconst li = steps.map((s, i) => `<li><b>${s.column === '*' ? 'كل الأعمدة' : s.column}</b>: ${s.why_ar || s.op}${s.op === 'unify_values' ? ` <span style=\"color:#777\">(${new Set(Object.values(s.args.mapping)).size} اسم موحّد)</span>${s.kept_as_is?.length ? `<br><span style=\"color:#b26a00\">رح تضل زي ما هي: ${s.kept_as_is.join('، ')}</span>` : ''}` : ''}</li>`).join('');\nconst html = `<div dir=\"rtl\" style=\"font-family:Tahoma,Arial,sans-serif;max-width:600px\">\n  <h2 style=\"margin:0 0 8px\">خطة تنظيف ملف ${prof.client}</h2>\n  <p>${prof.row_count} سطر · ${prof.columns.length} عمود</p>\n  <p>${clean.summary_ar}</p>\n  <ol>${li}</ol>\n  <p style=\"color:#777;font-size:13px\">ما في شي رح يتغيّر قبل موافقتك. وكل تغيير رح ينكتب بسجل، والأسطر اللي ما بنقدر نقرر فيها بترجعلك للمراجعة.</p>\n  <p><a href=\"${$execution.resumeUrl}\" style=\"background:#0a7a3d;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold\">✅ موافقة، نظّف الملف</a></p>\n  <p style=\"color:#999;font-size:12px\">الذكاء الاصطناعي شاف ${prof.sample.length} سطر بس من الملف، وملخص كل عمود.</p></div>`;\nreturn [{ json: { client: prof.client, plan: clean, dropped, html, subject: `خطة تنظيف: ${prof.client} (${prof.row_count} سطر)` } }];\n"
+      }
+    },
+    {
+      "id": "fa423979-d6e0-0284-2e89-549baa9db4a8",
+      "name": "Save draft recipe",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        1700,
+        450
+      ],
+      "parameters": {
+        "method": "POST",
+        "url": "={{ $('Config').first().json.supabase_url }}/rest/v1/cleaning_recipes",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "supabaseApi",
+        "sendHeaders": true,
+        "headerParameters": {
+          "parameters": [
+            {
+              "name": "Prefer",
+              "value": "return=representation"
+            }
+          ]
+        },
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify({ client: $json.client, plan: $json.plan, columns: $('Profile columns').first().json.columns, status: 'draft' }) }}",
+        "options": {}
+      },
+      "credentials": {
+        "supabaseApi": {
+          "name": "Supabase"
+        }
+      }
+    },
+    {
+      "id": "7b870b9b-83b6-3b40-4808-eeb8ae7308f8",
+      "name": "Ask for approval?",
+      "type": "n8n-nodes-base.if",
+      "typeVersion": 2.2,
+      "position": [
+        1900,
+        450
+      ],
+      "parameters": {
+        "conditions": {
+          "options": {
+            "caseSensitive": true,
+            "leftValue": "",
+            "typeValidation": "loose"
+          },
+          "combinator": "and",
+          "conditions": [
+            {
+              "leftValue": "={{ $('Config').first().json.ask_approval }}",
+              "rightValue": "",
+              "operator": {
+                "type": "boolean",
+                "operation": "true",
+                "singleValue": true
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "075a5161-2e99-ee89-e60e-087adde040b4",
+      "name": "Email the plan",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        2100,
+        450
+      ],
+      "parameters": {
+        "resource": "message",
+        "operation": "send",
+        "sendTo": "={{ $('Config').first().json.notify_email }}",
+        "subject": "={{ $('Check plan').first().json.subject }}",
+        "emailType": "html",
+        "message": "={{ $('Check plan').first().json.html }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "credentials": {
+        "gmailOAuth2": {
+          "name": "Gmail"
+        }
+      }
+    },
+    {
+      "id": "46060234-b431-d77c-a1c4-e4c50ab70cf2",
+      "name": "Wait for approval",
+      "type": "n8n-nodes-base.wait",
+      "typeVersion": 1.2,
+      "position": [
+        2300,
+        450
+      ],
+      "parameters": {
+        "resume": "webhook",
+        "httpMethod": "GET",
+        "limitWaitTime": true,
+        "limitType": "afterTimeInterval",
+        "resumeAmount": 7,
+        "resumeUnit": "days",
+        "options": {
+          "ignoreBots": true,
+          "responseData": "تمام، بلّشنا التنظيف. النتيجة رح توصلك على الإيميل خلال دقيقة."
+        }
+      }
+    },
+    {
+      "id": "d33ce3a5-98c6-de27-2915-4a9ed888c38a",
+      "name": "Clean every row",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1300,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// The cleaning engine: runs an approved plan on every row. Shared by the first run and the monthly run.\n// Rule: no silent change. Every cell that changes is logged; what can't be fixed with certainty is left\n// as it was and goes to review, with the reason.\nconst IND = '٠١٢٣٤٥٦٧٨٩';\nconst toLatinDigits = (t) => String(t ?? '').replace(/[٠-٩]/g, (d) => String(IND.indexOf(d)));\nconst trimText = (t) => String(t ?? '').replace(/\\s+/g, ' ').trim();\n// A key for comparing Arabic text, never written to the clean file: no tashkeel, one alef, ة→ه, ى→ي\nconst arabicKey = (t) => trimText(String(t ?? '').replace(/[ً-ْـ]/g, '').replace(/[أإآ]/g, 'ا').replace(/ة/g, 'ه').replace(/ى/g, 'ي')).toLowerCase();\nfunction normalizePhone(t) {\n  let d = toLatinDigits(t).replace(/\\D/g, '');\n  if (d.startsWith('00962')) d = d.slice(5); else if (d.startsWith('962')) d = d.slice(3); else if (d.startsWith('0')) d = d.slice(1);\n  return /^7[789]\\d{7}$/.test(d) ? '+962' + d : null;\n}\nfunction parseDate(t) {\n  const s = toLatinDigits(t).trim();\n  let y, m, d, x;\n  if ((x = s.match(/^(\\d{4})[-/.](\\d{1,2})[-/.](\\d{1,2})$/))) [y, m, d] = [+x[1], +x[2], +x[3]];\n  else if ((x = s.match(/^(\\d{1,2})[-/.](\\d{1,2})[-/.](\\d{4})$/))) {\n    [d, m, y] = [+x[1], +x[2], +x[3]];\n    if (d <= 12 && m <= 12 && d !== m) return [null, 'ambiguous'];   // 03/07: March or July? never guessed\n  } else return [null, 'invalid'];\n  const dt = new Date(Date.UTC(y, m - 1, d));\n  if (dt.getUTCFullYear() !== y || dt.getUTCMonth() !== m - 1 || dt.getUTCDate() !== d) return [null, 'invalid'];   // 31/02\n  return [`${y}-${String(m).padStart(2, '0')}-${String(d).padStart(2, '0')}`, null];\n}\nconst isValidEmail = (t) => /^[^@\\s]+@[^@\\s]+\\.[A-Za-z]{2,}$/.test(String(t ?? ''));\nconst REASON = { ambiguous: 'التاريخ غامض: اليوم والشهر ممكن يتبادلوا', invalid: 'التاريخ مش صحيح' };\n\nfunction runPlan(rawRows, plan, opts = {}) {\n  const idCol = Object.keys(rawRows[0] || {})[0];\n  let rows = rawRows.map((r) => ({ ...r }));\n  const changes = [], review = [], alerts = [];\n  const set = (r, col, val, rule) => { if (String(r[col] ?? '') !== String(val ?? '')) { changes.push({ customer_id: r[idCol], column: col, before: r[col], after: val, rule }); r[col] = val; } };\n  const flag = (r, col, reason) => review.push({ customer_id: r[idCol], column: col, value: r[col], reason });\n  for (const s of plan.steps || []) {\n    const cols = s.column === '*' ? Object.keys(rows[0] || {}).filter((c) => c !== idCol) : [s.column];\n    for (const col of cols) {\n      if (rows.length && !(col in rows[0])) { alerts.push(`العمود «${col}» مش موجود بالملف`); continue; }\n      if (s.op === 'arabic_digits_to_latin') rows.forEach((r) => set(r, col, toLatinDigits(r[col]), 'أرقام هندية ← عادية'));\n      else if (s.op === 'trim') rows.forEach((r) => set(r, col, trimText(r[col]), 'فراغات زيادة'));\n      else if (s.op === 'normalize_phone') rows.forEach((r) => { const p = normalizePhone(r[col]); if (p) set(r, col, p, 'رقم الهاتف بصيغة دولية'); else flag(r, col, r[col] ? 'رقم هاتف مش صحيح' : 'رقم الهاتف فاضي'); });\n      else if (s.op === 'unify_values') {\n        const map = {}; for (const [k, v] of Object.entries(s.args?.mapping || {})) map[trimText(k)] = v;\n        const known = new Set(Object.values(map));\n        const unseen = {};\n        rows.forEach((r) => { const v = trimText(r[col]);\n          if (map[v] !== undefined) set(r, col, map[v], 'توحيد الاسم');\n          else if (v && !known.has(v)) { flag(r, col, 'قيمة جديدة مش بالوصفة'); unseen[v] = (unseen[v] || 0) + 1; } });\n        for (const [v, n] of Object.entries(unseen)) alerts.push(`«${v}» بعمود ${col} (${n} سطر): قيمة جديدة ما بتغطيها الوصفة، تركناها للمراجعة`);\n      }\n      else if (s.op === 'parse_date') rows.forEach((r) => { if (!String(r[col] ?? '').trim()) return; const [iso, why] = parseDate(r[col]); if (iso) set(r, col, iso, 'توحيد صيغة التاريخ'); else flag(r, col, REASON[why]); });\n      else if (s.op === 'validate_email') rows.forEach((r) => { if (!isValidEmail(r[col])) flag(r, col, r[col] ? 'إيميل مش صحيح' : 'الإيميل فاضي'); });\n      else if (s.op === 'dedupe') {\n        const on = s.args?.match_on?.length ? s.args.match_on : [col];\n        const first = {}, keep = [];\n        for (const r of rows) {\n          const vals = on.map((c) => (c === 'phone' ? normalizePhone(r[c]) : arabicKey(r[c])));\n          if (vals.some((v) => !v)) { keep.push(r); continue; }   // an empty or invalid key matches nothing\n          const k = vals.join('|');\n          if (first[k]) changes.push({ customer_id: r[idCol], column: '*', before: r.name ?? '', after: '', rule: `مكرر: نفس ${on.join(' و')} زي ${first[k]}` });\n          else { first[k] = r[idCol]; keep.push(r); }\n        }\n        rows = keep;\n      }\n    }\n  }\n  return { clean_rows: rows, changes, review, alerts };\n}\n\nconst p = $('Plan to run').first().json;\nconst rows = $('Read file').all().map((i) => i.json);\nconst out = runPlan(rows, p.plan);\nreturn [{ json: { ...out, alerts: [...p.alerts, ...out.alerts] } }];\n"
+      }
+    },
+    {
+      "id": "af11bef2-92bc-050d-6f85-a1e1240f91de",
+      "name": "Quality score",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1500,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// The quality score, before and after, measured here and not by the engine that did the cleaning.\n// Each cell is checked for its kind (phone, date, email, city, name spacing); a duplicate row counts as bad.\nconst before = $('Read file').all().map((i) => i.json);\nconst res = $('Clean every row').first().json;\nconst p = $('Plan to run').first().json;\nconst after = res.clean_rows || [];\nconst PHONE = /^\\+9627[789]\\d{7}$/, DATE = /^\\d{4}-\\d{2}-\\d{2}$/, EMAIL = /^[^@\\s]+@[^@\\s]+\\.[a-z]{2,}$/i;\nconst cityStep = (p.plan.steps || []).find((s) => s.op === 'unify_values' && s.column === 'city');\nconst cities = new Set(Object.values(cityStep?.args?.mapping || {}));\nconst digits = (t) => String(t ?? '').replace(/[٠-٩]/g, (d) => String('٠١٢٣٤٥٦٧٨٩'.indexOf(d))).replace(/\\D/g, '').slice(-9);\nfunction score(rows) {\n  if (!rows.length) return 0;\n  const seen = new Set(); let good = 0, all = 0;\n  for (const r of rows) {\n    const key = digits(r.phone); const dup = key.length === 9 && seen.has(key); if (key.length === 9) seen.add(key);\n    for (const [c, v0] of Object.entries(r)) {\n      if (c === 'notes' || c === 'total_spent' || c === 'customer_id') continue;\n      const v = String(v0 ?? '');\n      const ok = !dup && (c === 'phone' ? PHONE.test(v) : c === 'signup_date' ? DATE.test(v) : c === 'email' ? EMAIL.test(v)\n        : c === 'city' ? cities.has(v) : c === 'name' ? v !== '' && v === v.trim() && !/\\s{2,}/.test(v) : true);\n      all++; good += ok;\n    }\n  }\n  return Math.round((good / all) * 1000) / 10;\n}\nconst by = {};\nfor (const c of res.changes) by[c.rule.startsWith('مكرر') ? 'مكرر انحذف' : c.rule] = (by[c.rule.startsWith('مكرر') ? 'مكرر انحذف' : c.rule] || 0) + 1;\nconst why = {};\nfor (const r of res.review) why[r.reason] = (why[r.reason] || 0) + 1;\nconst q = { client: p.client, mode: p.mode, quality_before: score(before), quality_after: score(after),\n  rows_before: before.length, rows_after: after.length, duplicates_removed: before.length - after.length,\n  changes: res.changes.length, review_cells: res.review.length, review_rows: new Set(res.review.map((r) => r.customer_id)).size,\n  by_rule: by, by_reason: why, alerts: res.alerts };\n// The «الملخص» tab\nq.summary = [\n  ['جودة الملف قبل', `${q.quality_before}%`], ['جودة الملف بعد', `${q.quality_after}%`],\n  ['عدد الأسطر قبل', q.rows_before], ['عدد الأسطر بعد', q.rows_after], ['مكرر انحذف', q.duplicates_removed],\n  ['خلايا تغيّرت', q.changes], ['أسطر بحاجة مراجعة', q.review_rows],\n  ...Object.entries(by).map(([k, v]) => [`تغيير: ${k}`, v]), ...Object.entries(why).map(([k, v]) => [`مراجعة: ${k}`, v]),\n  ...res.alerts.map((a) => ['⚠️ تنبيه', a]),\n].map(([k, v]) => ({ 'البند': k, 'القيمة': v }));\nreturn [{ json: q }];\n"
+      }
+    },
+    {
+      "id": "d692cb90-125b-f4ea-91dd-e3cde6b9e765",
+      "name": "Create spreadsheet",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        1700,
+        300
+      ],
+      "parameters": {
+        "resource": "spreadsheet",
+        "operation": "create",
+        "title": "={{ $json.client }} · تنظيف {{ $now.setZone('Asia/Amman').toFormat('yyyy-MM-dd HH:mm') }}",
+        "sheetsUi": {
+          "sheetValues": [
+            {
+              "title": "النظيف"
+            },
+            {
+              "title": "سجل التغييرات"
+            },
+            {
+              "title": "بحاجة مراجعة"
+            },
+            {
+              "title": "الملخص"
+            }
+          ]
+        },
+        "options": {}
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Google Sheets"
+        }
+      }
+    },
+    {
+      "id": "64676f43-5cb6-a4a6-cc0b-bd447b4b4325",
+      "name": "Rows: Clean",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        1900,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// Rows for the «النظيف» tab\nconst rows = $('Clean every row').first().json.clean_rows;\nreturn (rows.length ? rows : [{ 'ملاحظة': 'ما في شي هون' }]).map((json) => ({ json }));\n"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "73c98ab7-77d3-35af-aeaf-396ff2ee573b",
+      "name": "Write: Clean",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        2100,
+        300
+      ],
+      "parameters": {
+        "resource": "sheet",
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $('Create spreadsheet').first().json.spreadsheetId }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "النظيف"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {
+          "cellFormat": "RAW"
+        }
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Google Sheets"
+        }
+      }
+    },
+    {
+      "id": "3b2bd516-d09c-c806-07ce-3429a64c253a",
+      "name": "Rows: Changes",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2300,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// Rows for the «سجل التغييرات» tab\nconst rows = $('Clean every row').first().json.changes.map((c) => ({ 'رقم العميل': c.customer_id, 'العمود': c.column, 'قبل': c.before, 'بعد': c.after, 'شو صار': c.rule }));\nreturn (rows.length ? rows : [{ 'ملاحظة': 'ما في شي هون' }]).map((json) => ({ json }));\n"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "5ccb5918-43a6-e73d-1928-02fd1890b736",
+      "name": "Write: Changes",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        2500,
+        300
+      ],
+      "parameters": {
+        "resource": "sheet",
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $('Create spreadsheet').first().json.spreadsheetId }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "سجل التغييرات"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {
+          "cellFormat": "RAW"
+        }
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Google Sheets"
+        }
+      }
+    },
+    {
+      "id": "eabe729c-5454-630e-3a1f-233ca741cfca",
+      "name": "Rows: Review",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        2700,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// Rows for the «بحاجة مراجعة» tab\nconst rows = $('Clean every row').first().json.review.map((r) => ({ 'رقم العميل': r.customer_id, 'العمود': r.column, 'القيمة': r.value, 'السبب': r.reason }));\nreturn (rows.length ? rows : [{ 'ملاحظة': 'ما في شي هون' }]).map((json) => ({ json }));\n"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "80cc4776-ef50-a631-96e0-2d582414def5",
+      "name": "Write: Review",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        2900,
+        300
+      ],
+      "parameters": {
+        "resource": "sheet",
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $('Create spreadsheet').first().json.spreadsheetId }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "بحاجة مراجعة"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {
+          "cellFormat": "RAW"
+        }
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Google Sheets"
+        }
+      }
+    },
+    {
+      "id": "b0468a94-4a7b-8dab-5c98-1544aecc47e9",
+      "name": "Rows: Summary",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3100,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// Rows for the «الملخص» tab\nconst rows = $('Quality score').first().json.summary;\nreturn (rows.length ? rows : [{ 'ملاحظة': 'ما في شي هون' }]).map((json) => ({ json }));\n"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "032e3bec-6ee4-8065-d369-3cd5ee65b8ac",
+      "name": "Write: Summary",
+      "type": "n8n-nodes-base.googleSheets",
+      "typeVersion": 4.7,
+      "position": [
+        3300,
+        300
+      ],
+      "parameters": {
+        "resource": "sheet",
+        "operation": "append",
+        "documentId": {
+          "__rl": true,
+          "mode": "id",
+          "value": "={{ $('Create spreadsheet').first().json.spreadsheetId }}"
+        },
+        "sheetName": {
+          "__rl": true,
+          "mode": "name",
+          "value": "الملخص"
+        },
+        "columns": {
+          "mappingMode": "autoMapInputData",
+          "value": {}
+        },
+        "options": {
+          "cellFormat": "RAW"
+        }
+      },
+      "credentials": {
+        "googleSheetsOAuth2Api": {
+          "name": "Google Sheets"
+        }
+      }
+    },
+    {
+      "id": "99b039e2-f246-b575-68bf-4c6d12196668",
+      "name": "Build result email",
+      "type": "n8n-nodes-base.code",
+      "typeVersion": 2,
+      "position": [
+        3500,
+        300
+      ],
+      "parameters": {
+        "jsCode": "// The result, in plain Arabic for the business owner.\nconst q = $('Quality score').first().json;\n// \\u2066…\\u2069 (a left-to-right isolate) keeps \"92.9%\" from showing as \"%92.9\" inside Arabic text\nconst pct = (n) => `\\u2066${n}%\\u2069`;\nconst sheet = `https://docs.google.com/spreadsheets/d/${$('Create spreadsheet').first().json.spreadsheetId}`;\nconst li = (o) => Object.entries(o).sort((a, b) => b[1] - a[1]).map(([k, n]) => `<li>${k}: <b>${n}</b></li>`).join('');\nconst alerts = q.alerts.length ? `<div style=\"background:#fff4e5;border-right:4px solid #f0a500;padding:10px 14px;margin:14px 0\"><b>⚠️ شغلات ما بتغطيها الوصفة، تركناها زي ما هي:</b><ul>${q.alerts.map((a) => `<li>${a}</li>`).join('')}</ul></div>` : '';\nconst html = `<div dir=\"rtl\" style=\"font-family:Tahoma,Arial,sans-serif;max-width:620px\">\n  <p style=\"color:#777;margin:0\">${q.mode === 'first' ? 'أول ملف، بالخطة اللي وافقتي عليها' : 'ملف جديد، بالوصفة المحفوظة، بدون تدخّل'}</p>\n  <h2 style=\"margin:4px 0 12px\">${q.client}: جودة الملف من ${pct(q.quality_before)} لـ ${pct(q.quality_after)}</h2>\n  <p>${q.rows_before} سطر ← ${q.rows_after} · انحذف ${q.duplicates_removed} مكرر · تغيّرت ${q.changes} خلية · ${q.review_rows} سطر بحاجة مراجعة</p>\n  ${alerts}\n  <p><b>شو تغيّر</b></p><ul>${li(q.by_rule)}</ul>\n  <p><b>شو ضل بحاجة مراجعة</b> (ما انلمس، لأنه ما في جواب أكيد)</p><ul>${li(q.by_reason)}</ul>\n  <p><a href=\"${sheet}\" style=\"background:#0a7a3d;color:#fff;padding:12px 22px;border-radius:8px;text-decoration:none;font-weight:bold\">افتح الملف النظيف</a></p>\n  <p style=\"color:#999;font-size:12px\">بالملف 4 صفحات: النظيف · سجل التغييرات (كل خلية تغيّرت، قبل وبعد) · بحاجة مراجعة · الملخص.</p></div>`;\nreturn [{ json: { subject: `${q.client}: الملف نظيف · جودته من ${pct(q.quality_before)} لـ ${pct(q.quality_after)}`, html,\n  recipe_patch: q.mode === 'first'\n    ? { status: 'approved', approved_at: $now.toISO(), quality_before: q.quality_before, quality_after: q.quality_after, runs: 1, last_run_at: $now.toISO() }\n    : { runs: $('Plan to run').first().json.runs + 1, last_run_at: $now.toISO() } } }];\n"
+      },
+      "executeOnce": true
+    },
+    {
+      "id": "8275317b-c118-f02d-5b04-93f1c9ececae",
+      "name": "Update recipe",
+      "type": "n8n-nodes-base.httpRequest",
+      "typeVersion": 4.2,
+      "position": [
+        3700,
+        300
+      ],
+      "parameters": {
+        "method": "PATCH",
+        "url": "={{ $('Config').first().json.supabase_url }}/rest/v1/cleaning_recipes?id=eq.{{ $('Plan to run').first().json.recipe_id }}",
+        "authentication": "predefinedCredentialType",
+        "nodeCredentialType": "supabaseApi",
+        "sendBody": true,
+        "specifyBody": "json",
+        "jsonBody": "={{ JSON.stringify($json.recipe_patch) }}",
+        "options": {}
+      },
+      "credentials": {
+        "supabaseApi": {
+          "name": "Supabase"
+        }
+      }
+    },
+    {
+      "id": "9c157706-3d20-b5f8-61a4-bba8401f1771",
+      "name": "Email the result",
+      "type": "n8n-nodes-base.gmail",
+      "typeVersion": 2.1,
+      "position": [
+        3900,
+        300
+      ],
+      "parameters": {
+        "resource": "message",
+        "operation": "send",
+        "sendTo": "={{ $('Config').first().json.notify_email }}",
+        "subject": "={{ $('Build result email').first().json.subject }}",
+        "emailType": "html",
+        "message": "={{ $('Build result email').first().json.html }}",
+        "options": {
+          "appendAttribution": false
+        }
+      },
+      "credentials": {
+        "gmailOAuth2": {
+          "name": "Gmail"
+        }
+      }
+    }
+  ],
+  "connections": {
+    "Upload file": {
+      "main": [
+        [
+          {
+            "node": "Read file",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Read file": {
+      "main": [
+        [
+          {
+            "node": "Config",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo: month 1 (500 customers)": {
+      "main": [
+        [
+          {
+            "node": "Download month 1",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download month 1": {
+      "main": [
+        [
+          {
+            "node": "Read file",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Demo: month 2 (saved recipe)": {
+      "main": [
+        [
+          {
+            "node": "Download month 2",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Download month 2": {
+      "main": [
+        [
+          {
+            "node": "Read file",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Config": {
+      "main": [
+        [
+          {
+            "node": "Find saved recipe",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Find saved recipe": {
+      "main": [
+        [
+          {
+            "node": "Has a recipe?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Has a recipe?": {
+      "main": [
+        [
+          {
+            "node": "Plan to run",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Profile columns",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Plan to run": {
+      "main": [
+        [
+          {
+            "node": "Clean every row",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Profile columns": {
+      "main": [
+        [
+          {
+            "node": "Plan the cleaning (AI)",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Plan the cleaning (AI)": {
+      "main": [
+        [
+          {
+            "node": "Check plan",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Check plan": {
+      "main": [
+        [
+          {
+            "node": "Save draft recipe",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Save draft recipe": {
+      "main": [
+        [
+          {
+            "node": "Ask for approval?",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Ask for approval?": {
+      "main": [
+        [
+          {
+            "node": "Email the plan",
+            "type": "main",
+            "index": 0
+          }
+        ],
+        [
+          {
+            "node": "Plan to run",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Email the plan": {
+      "main": [
+        [
+          {
+            "node": "Wait for approval",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Wait for approval": {
+      "main": [
+        [
+          {
+            "node": "Plan to run",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Clean every row": {
+      "main": [
+        [
+          {
+            "node": "Quality score",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Quality score": {
+      "main": [
+        [
+          {
+            "node": "Create spreadsheet",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Create spreadsheet": {
+      "main": [
+        [
+          {
+            "node": "Rows: Clean",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rows: Clean": {
+      "main": [
+        [
+          {
+            "node": "Write: Clean",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write: Clean": {
+      "main": [
+        [
+          {
+            "node": "Rows: Changes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rows: Changes": {
+      "main": [
+        [
+          {
+            "node": "Write: Changes",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write: Changes": {
+      "main": [
+        [
+          {
+            "node": "Rows: Review",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rows: Review": {
+      "main": [
+        [
+          {
+            "node": "Write: Review",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write: Review": {
+      "main": [
+        [
+          {
+            "node": "Rows: Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Rows: Summary": {
+      "main": [
+        [
+          {
+            "node": "Write: Summary",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Write: Summary": {
+      "main": [
+        [
+          {
+            "node": "Build result email",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Build result email": {
+      "main": [
+        [
+          {
+            "node": "Update recipe",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    },
+    "Update recipe": {
+      "main": [
+        [
+          {
+            "node": "Email the result",
+            "type": "main",
+            "index": 0
+          }
+        ]
+      ]
+    }
+  },
+  "settings": {
+    "executionOrder": "v1"
+  },
+  "pinData": {},
+  "meta": {
+    "templateCredsSetupCompleted": false
+  }
+}

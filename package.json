@@ -1,0 +1,13 @@
+{
+  "name": "arabic-data-cleaner",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node dev/build.mjs",
+    "test": "node dev/run-local.mjs",
+    "check": "node scripts/check-clean.mjs"
+  },
+  "devDependencies": {
+    "@n8n/workflow-sdk": "0.42.6"
+  }
+}
