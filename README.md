@@ -47,6 +47,8 @@ And the engine never guesses: `7-12-2025` is 7 December or 12 July, so it goes t
 
 ## The workflow
 
+<img src="assets/workflow.png" alt="The workflow's path. In: upload form or demo, read the file, config, find the client's saved recipe. No recipe (first file): profile columns from 20 rows, Gemini plans with 7 allowed steps, code checks the plan, draft recipe saved, plan emailed, wait for the owner's approval. Recipe found (later files): use the saved recipe with no approval, report new columns and values. Then both: clean every row with a change log and review list, quality score, Google Sheet with 4 tabs, recipe updated, result email." width="100%">
+
 **Upload (form) or demo** → *Find saved recipe* →
 - **no recipe:** profile the columns → Gemini plans → *Check plan* (code) → draft recipe → **plan emailed, wait for approval**
 - **recipe found:** use it, and note any column it has never seen
