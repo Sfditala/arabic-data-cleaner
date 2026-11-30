@@ -22,6 +22,6 @@ const profile = cols.map((c) => {
 // A fixed, spread-out sample: every k-th row, so it is the same each run
 const k = Math.max(1, Math.floor(rows.length / cfg.sample_rows));
 const sample = rows.filter((_, i) => i % k === 0).slice(0, cfg.sample_rows);
-const client = $('Upload file').isExecuted ? String($('Upload file').first().json.client || 'عميل').trim() : 'متجر تجريبي';
+const client = cfg.client;
 return [{ json: { client, row_count: rows.length, columns: cols, profile, sample,
   prompt: JSON.stringify({ row_count: rows.length, profile, sample }) } }];

@@ -117,3 +117,22 @@ with open(os.path.join(DATA, 'truth.csv'), 'w', newline='', encoding='utf-8') as
   w = csv.DictWriter(f, fieldnames=list(truth[0])); w.writeheader(); w.writerows(truth)
 json.dump(counts, open(os.path.join(DATA, 'planted.json'), 'w'), ensure_ascii=False, indent=1)
 print(len(rows), 'rows'); print(json.dumps(counts, ensure_ascii=False, indent=1))
+
+# ---- Month 2: a new export from the same store, to test the saved recipe with no one approving ----
+# Same formats, new customers, plus what the recipe has never seen: a new city (الرمثا, 9 rows) and a new column (notes).
+rows.clear(); truth.clear()
+CITIES['الرمثا'] = ['الرمثا', 'Ramtha', 'رمثا']
+month2 = []
+for i in range(150):
+  while True:
+    first, last = random.choice(FIRST), random.choice(LAST)
+    local9 = '7' + random.choice('789') + ''.join(random.choice('0123456789') for _ in range(7))
+    if local9 not in used: used.add(local9); break
+  city = 'الرمثا' if i < 9 else random.choices(list(CITIES)[:-1], CITY_W)[0]
+  y, m, d = 2026, random.randint(1, 10), random.randint(1, 28)
+  month2.append(dict(first=first, last=last, local9=local9, city=city, date=(y, m, d), email=f'{EN[first].lower()}.{EN[last].lower().replace("al-", "")}{random.randint(1, 99)}@example.com', spent=random.choice([0, 20, 55.5, 99])))
+for p in month2: emit(p)
+for i, r in enumerate(rows): r['customer_id'] = f'C{2001 + i}'; r['notes'] = random.choice(['', '', '', 'عميل VIP', 'اتصل مساءً', 'توصيل للبيت'])
+with open(os.path.join(DATA, 'customers-month2.csv'), 'w', newline='', encoding='utf-8') as f:
+  w = csv.DictWriter(f, fieldnames=list(rows[0])); w.writeheader(); w.writerows(rows)
+print('month 2:', len(rows), 'rows ·', sum(1 for p in month2 if p['city'] == 'الرمثا'), 'in a city the recipe has never seen · new column: notes')
