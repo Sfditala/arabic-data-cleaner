@@ -24,8 +24,14 @@ const sb = (v, name, method, path, { body, headers, settings = '' } = {}) => `co
 const gmail = (v, name, subject, html) => `const ${v} = node({ type: 'n8n-nodes-base.gmail', version: 2.1, config: { name: ${J(name)}, parameters: {
   resource: 'message', operation: 'send', sendTo: expr("{{ $('Config').first().json.notify_email }}"), subject: expr(${J(subject)}), emailType: 'html', message: expr(${J(html)}),
   options: { appendAttribution: false } }, credentials: ${cred('gmailOAuth2', 'Gmail')} } });`;
-const TABS = [['clean', 'النظيف', 'Clean'], ['changes', 'سجل التغييرات', 'Changes'], ['review', 'بحاجة مراجعة', 'Review'], ['summary', 'الملخص', 'Summary']];
-const tabNodes = TABS.map(([k, title, en]) => `${codeNode(`prep_${k}`, `Rows: ${en}`, code('08-sheets.js').replace("'__TAB__'", J(k)), ', executeOnce: true')}
+// The four tabs of the result spreadsheet. Each "Rows:" node turns the engine's answer into rows for one tab.
+const TABS = [
+  ['clean', 'النظيف', 'Clean', "$('Clean every row').first().json.clean_rows"],
+  ['changes', 'سجل التغييرات', 'Changes', "$('Clean every row').first().json.changes.map((c) => ({ 'رقم العميل': c.customer_id, 'العمود': c.column, 'قبل': c.before, 'بعد': c.after, 'شو صار': c.rule }))"],
+  ['review', 'بحاجة مراجعة', 'Review', "$('Clean every row').first().json.review.map((r) => ({ 'رقم العميل': r.customer_id, 'العمود': r.column, 'القيمة': r.value, 'السبب': r.reason }))"],
+  ['summary', 'الملخص', 'Summary', "$('Quality score').first().json.summary"],
+];
+const tabNodes = TABS.map(([k, title, en, rows]) => `${codeNode(`prep_${k}`, `Rows: ${en}`, `// Rows for the «${title}» tab\nconst rows = ${rows};\nreturn (rows.length ? rows : [{ 'ملاحظة': 'ما في شي هون' }]).map((json) => ({ json }));\n`, ', executeOnce: true')}
 const write_${k} = node({ type: 'n8n-nodes-base.googleSheets', version: 4.7, config: { name: ${J(`Write: ${en}`)}, parameters: {
   resource: 'sheet', operation: 'append', documentId: { __rl: true, mode: 'id', value: "={{ $('Create spreadsheet').first().json.spreadsheetId }}" },
   sheetName: { __rl: true, mode: 'name', value: ${J(title)} }, columns: { mappingMode: 'autoMapInputData', value: {} }, options: { cellFormat: 'RAW' } },

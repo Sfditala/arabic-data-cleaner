@@ -39,6 +39,11 @@ def date_formats(y, m, d):
   return {'iso': f'{y}-{m:02d}-{d:02d}', 'dmy': f'{d:02d}/{m:02d}/{y}', 'dmy_dash': f'{d}-{m}-{y}', 'dmy_ind': f'{d:02d}/{m:02d}/{y}'.translate(IND), 'ymd_slash': f'{y}/{m:02d}/{d:02d}'}
 
 people, rows, truth = [], [], []
+emails = set()
+def unique_email(first, last):
+  while True:
+    e = f'{EN[first].lower()}.{EN[last].lower().replace("al-", "")}{random.randint(1, 99)}@example.com'
+    if e not in emails: emails.add(e); return e
 counts = dict(duplicates=0, duplicates_english_name=0, city_variants=0, phones_reformatted=0, phones_invalid=0, phones_arabic_digits=0,
               dates_reformatted=0, dates_ambiguous=0, dates_invalid=0, emails_invalid=0, extra_spaces=0, empty_phone=0)
 used = set()
@@ -49,7 +54,7 @@ for i in range(460):
     if local9 not in used: used.add(local9); break
   city = random.choices(list(CITIES), CITY_W)[0]
   y, m, d = random.choice([2023, 2024, 2025]), random.randint(1, 12), random.randint(1, 28)
-  email = f'{EN[first].lower()}.{EN[last].lower().replace("al-", "")}{random.randint(1, 99)}@example.com'
+  email = unique_email(first, last)
   people.append(dict(first=first, last=last, local9=local9, city=city, date=(y, m, d), email=email, spent=random.choice([0, 15.5, 42, 88.25, 120, 230.75, 310])))
 
 def emit(p, dup_of=None, english=False):
@@ -130,7 +135,7 @@ for i in range(150):
     if local9 not in used: used.add(local9); break
   city = 'الرمثا' if i < 9 else random.choices(list(CITIES)[:-1], CITY_W)[0]
   y, m, d = 2026, random.randint(1, 10), random.randint(1, 28)
-  month2.append(dict(first=first, last=last, local9=local9, city=city, date=(y, m, d), email=f'{EN[first].lower()}.{EN[last].lower().replace("al-", "")}{random.randint(1, 99)}@example.com', spent=random.choice([0, 20, 55.5, 99])))
+  month2.append(dict(first=first, last=last, local9=local9, city=city, date=(y, m, d), email=unique_email(first, last), spent=random.choice([0, 20, 55.5, 99])))
 for p in month2: emit(p)
 for i, r in enumerate(rows): r['customer_id'] = f'C{2001 + i}'; r['notes'] = random.choice(['', '', '', 'عميل VIP', 'اتصل مساءً', 'توصيل للبيت'])
 with open(os.path.join(DATA, 'customers-month2.csv'), 'w', newline='', encoding='utf-8') as f:

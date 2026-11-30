@@ -27,7 +27,16 @@ const by = {};
 for (const c of res.changes) by[c.rule.startsWith('مكرر') ? 'مكرر انحذف' : c.rule] = (by[c.rule.startsWith('مكرر') ? 'مكرر انحذف' : c.rule] || 0) + 1;
 const why = {};
 for (const r of res.review) why[r.reason] = (why[r.reason] || 0) + 1;
-return [{ json: { client: p.client, mode: p.mode, quality_before: score(before), quality_after: score(after),
+const q = { client: p.client, mode: p.mode, quality_before: score(before), quality_after: score(after),
   rows_before: before.length, rows_after: after.length, duplicates_removed: before.length - after.length,
   changes: res.changes.length, review_cells: res.review.length, review_rows: new Set(res.review.map((r) => r.customer_id)).size,
-  by_rule: by, by_reason: why, alerts: res.alerts } }];
+  by_rule: by, by_reason: why, alerts: res.alerts };
+// The «الملخص» tab
+q.summary = [
+  ['جودة الملف قبل', `${q.quality_before}%`], ['جودة الملف بعد', `${q.quality_after}%`],
+  ['عدد الأسطر قبل', q.rows_before], ['عدد الأسطر بعد', q.rows_after], ['مكرر انحذف', q.duplicates_removed],
+  ['خلايا تغيّرت', q.changes], ['أسطر بحاجة مراجعة', q.review_rows],
+  ...Object.entries(by).map(([k, v]) => [`تغيير: ${k}`, v]), ...Object.entries(why).map(([k, v]) => [`مراجعة: ${k}`, v]),
+  ...res.alerts.map((a) => ['⚠️ تنبيه', a]),
+].map(([k, v]) => ({ 'البند': k, 'القيمة': v }));
+return [{ json: q }];

@@ -12,7 +12,7 @@ Allowed ops, and their args:
 - unify_values: {"mapping": {"<variant>": "<the right value>", ...}}   only variants you can SEE in the profile; never invent values
 - parse_date: {"output": "YYYY-MM-DD", "if_ambiguous": "review"}      day/month that could be either goes to review, never guessed
 - validate_email: {}                         invalid emails go to review, they are not "fixed"
-- dedupe: {"match_on": ["<column>", ...], "keep": "first"}            the same customer twice. match_on = what identifies a person (a phone, an email), never an ID column that is different on every row
+- dedupe: {"match_on": ["<column>", ...], "keep": "first"}            the same customer twice. match_on = what identifies a person (a phone, an email), never an ID column that is different on every row. Do not match on a name: the same person is often written once in Arabic and once in English (محمد العلي / Mohammad Al-Ali)
 
 Rules:
 - Use only these ops. If a problem needs something else, mention it in summary_ar and leave it.

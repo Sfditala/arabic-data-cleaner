@@ -1,15 +1,15 @@
 {
  "duplicates": 40,
  "duplicates_english_name": 10,
- "city_variants": 432,
- "phones_reformatted": 396,
- "phones_invalid": 27,
- "phones_arabic_digits": 64,
- "dates_reformatted": 219,
- "dates_ambiguous": 97,
- "dates_invalid": 8,
- "emails_invalid": 28,
- "extra_spaces": 43,
+ "city_variants": 424,
+ "phones_reformatted": 409,
+ "phones_invalid": 20,
+ "phones_arabic_digits": 72,
+ "dates_reformatted": 209,
+ "dates_ambiguous": 102,
+ "dates_invalid": 6,
+ "emails_invalid": 26,
+ "extra_spaces": 34,
  "empty_phone": 19,
- "duplicates_findable_by_phone": 33
+ "duplicates_findable_by_phone": 36
 }
